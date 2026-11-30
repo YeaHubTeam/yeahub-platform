@@ -1,7 +1,9 @@
 import { i18n, Translation } from '@/shared/config';
 
-export const getDeleteResourceApiErrorMessage = (message?: string) => {
-	switch (message) {
+import { type DeleteResourceError } from '../../model/types/resource';
+
+export const getDeleteResourceApiErrorMessage = (error: ApiErrorData<DeleteResourceError>) => {
+	switch (error.message) {
 		case 'auth.auth.unauthorized':
 			return i18n.t(Translation.TOAST_RESOURCES_DELETE_AUTH_UNAUTHORIZED);
 

@@ -1,5 +1,8 @@
-import { ApiTags, baseApi } from '@/shared/config';
-import { route } from '@/shared/libs';
+import { ApiTags, baseApi, i18n, i18Namespace, Translation } from '@/shared/config';
+import { handleApiError, route } from '@/shared/libs';
+import { toast } from '@/shared/ui/Toast';
+
+import { getDeleteResourceApiErrorMessage } from '@/entities/resource/lib/utils/getDeleteResourceApiErrorMessage';
 
 import { resourceApiUrls } from '../model/constants/resource';
 import {
@@ -12,7 +15,6 @@ import {
 	GetMyRequestsResourcesResponse,
 	GetResourceKeywordsResponse,
 	GetResourceKeywordsParamsRequest,
-	DeleteResourceParamsRequest,
 } from '../model/types/resource';
 import {
 	GetResourceRequestsResponse,
@@ -93,11 +95,23 @@ const resourceApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.RESOURCES],
 		}),
-		deleteResource: build.mutation<void, DeleteResourceParamsRequest>({
-			query: ({ resourceId }) => ({
+		deleteResource: build.mutation<void, string>({
+			query: (resourceId) => ({
 				url: route(resourceApiUrls.deleteResource, resourceId),
 				method: 'DELETE',
 			}),
+			async onQueryStarted(_, { queryFulfilled }) {
+				try {
+					await queryFulfilled;
+					toast.success(
+						i18n.t(Translation.TOAST_RESOURCES_DELETE_SINGLE_SUCCESS, {
+							ns: i18Namespace.translation,
+						}),
+					);
+				} catch (error) {
+					toast.error(handleApiError(error, getDeleteResourceApiErrorMessage));
+				}
+			},
 			invalidatesTags: [ApiTags.RESOURCES],
 		}),
 	}),

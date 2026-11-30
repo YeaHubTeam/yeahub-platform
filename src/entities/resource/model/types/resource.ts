@@ -115,9 +115,11 @@ export interface GetResourceKeywordsParamsRequest {
 	title?: string;
 }
 
-export type DeleteResourceParamsRequest = {
-	resourceId: string;
-};
+export type DeleteResourceError =
+	| 'auth.auth.unauthorized'
+	| 'auth.user.verified'
+	| 'auth.roles.author_can_change_only_own'
+	| 'externalproducts.catalog.not_found';
 
 export type ResourceCreateError =
 	| 'auth.auth.unauthorized'
