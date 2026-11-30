@@ -57,6 +57,7 @@ export enum Translation {
 	SIDEBAR_MENU_TEST_QUESTIONS = 'sidebar.menu.testQuestions',
 	SIDEBAR_MENU_SKILLS = 'sidebar.menu.skills',
 	SIDEBAR_MENU_COLLECTIONS = 'sidebar.menu.collections',
+	SIDEBAR_MENU_COMPANIES = 'sidebar.menu.companies',
 	SIDEBAR_MENU_ANALYTICS = 'sidebar.menu.analytics',
 	SIDEBAR_MENU_TASKS = 'sidebar.menu.tasks',
 	SIDEBAR_MENU_FEATURE_FLAGS = 'sidebar.menu.featureFlags',
@@ -326,6 +327,12 @@ export enum Translation {
 	TOAST_COLLECTIONS_CREATE_TINIFY_RESIZE_FAILED = 'toast.collections.create.tinify.resize.failed',
 	TOAST_COLLECTIONS_CREATE_COLLECTION_USER_DELETED = 'toast.collections.create.collection.user.deleted',
 	TOAST_COLLECTIONS_CREATE_COLLECTION_CREATE_CONFLICT = 'toast.collections.create.collection.create.conflict',
+	TOAST_TOPIC_CREATE_SUCCESS = 'toast.topics.create.success',
+	TOAST_TOPIC_CREATE_FAILED = 'toast.topics.create.failed',
+	TOAST_TOPIC_CREATE_AUTH_UNAUTHORIZED = 'toast.topics.create.auth.unauthorized',
+	TOAST_TOPIC_CREATE_AUTH_USER_VERIFIED = 'toast.topics.create.auth.user.verified',
+	TOAST_TOPIC_CREATE_AUTH_ROLES_ADMIN_OR_AUTHOR_REQUIRED = 'toast.topics.create.auth.roles.admin.or.author.required',
+	TOAST_TOPIC_CREATE_TITLE_CONFLICT = 'toast.topics.create.topic.title.conflict',
 
 	/* Live Coding */
 	TASKS_TITLE = 'tasks.title',
@@ -508,7 +515,15 @@ export enum Topics {
 	SELECT_EMPTY = 'select.empty',
 	SELECT_SELECTED = 'select.selected',
 	TITLE_SHORT = 'title.short',
+	TITLE_FULL = 'title.full',
+	TITLE_LABEL = 'title.label',
+	TITLE_PLACEHOLDER = 'title.placeholder',
 	SKILL_TITLE = 'skill.title',
+	SKILL_LABEL = 'skill.label',
+	DESCRIPTION_FULL = 'description.full',
+	DESCRIPTION_LABEL = 'description.label',
+	DESCRIPTION_PLACEHOLDER = 'description.placeholder',
+	CREATE_PAGE_TITLE = 'create.page.title',
 	CREATED_AT = 'created.at',
 	STUB_EMPTY_TOPICS_TITLE = 'stub.empty.topics.title',
 	STUB_EMPTY_TOPICS_SUBTITLE = 'stub.empty.topics.subtitle',
@@ -996,12 +1011,23 @@ export enum Collections {
 }
 
 export enum Companies {
+	TITLE_SHORT = 'title.short',
+	TITLE_MY = 'title.my',
+	ICON_SHORT = 'icon.short',
+	AUTHOR = 'author',
+	AUTHOR_PLACEHOLDER = 'author.placeholder',
+	CREATED_AT = 'created-at',
 	SELECT_CHOOSE = 'select.choose',
 	SELECT_EMPTY = 'select.empty',
 	SELECT_SELECTED = 'select.selected',
 	SELECT_FILTER_TITLE = 'select.filter.title',
 	SELECT_FILTER_CHOOSE = 'select.filter.choose',
 	SELECT_FILTER_NOT_FOUND = 'select.filter.not.found',
+	STUB_EMPTY_COMPANIES_TITLE = 'stub.empty.companies.title',
+	STUB_EMPTY_COMPANIES_SUBTITLE = 'stub.empty.companies.subtitle',
+	STUB_FILTER_COMPANIES_TITLE = 'stub.filter.companies.title',
+	STUB_FILTER_COMPANIES_SUBTITLE = 'stub.filter.companies.subtitle',
+	STUB_FILTER_COMPANIES_SUBMIT = 'stub.filter.companies.submit',
 }
 
 export enum Subscription {

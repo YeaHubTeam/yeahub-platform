@@ -2,6 +2,7 @@ import { createBrowserRouter, Outlet } from 'react-router-dom';
 
 import CareerIcon from '@/shared/assets/icons/career.svg';
 import Collection from '@/shared/assets/icons/collection.svg';
+import Companies from '@/shared/assets/icons/companies.svg';
 import Crown from '@/shared/assets/icons/crown.svg';
 import CursorSquare from '@/shared/assets/icons/cursorSquare.svg';
 import EducationIcon from '@/shared/assets/icons/education.svg';
@@ -33,6 +34,7 @@ import { CollectionCreatePage } from '@/pages/admin/collection/collectionCreate'
 import { CollectionPage as AdminCollectionPage } from '@/pages/admin/collection/collectionDetail';
 import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
+import { CompaniesPage } from '@/pages/admin/company/companies';
 import { FeatureFlagCreatePage } from '@/pages/admin/featureFlag/featureFlagCreate';
 import { FeatureFlagsPage } from '@/pages/admin/featureFlag/featureFlags';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
@@ -56,6 +58,7 @@ import { TaskEditPage } from '@/pages/admin/task/taskEdit';
 import { TasksTablePage } from '@/pages/admin/task/tasks';
 import { TestQuestionCreatePage } from '@/pages/admin/testQuestion/testQuestionCreate';
 import { TestQuestionsPage } from '@/pages/admin/testQuestion/testQuestions';
+import { TopicCreatePage } from '@/pages/admin/topic/topicCreate';
 import { TopicsPage } from '@/pages/admin/topic/topics';
 import { UserDetailPage } from '@/pages/admin/user/userDetail';
 import { UserEditPage } from '@/pages/admin/user/userEdit';
@@ -270,6 +273,13 @@ const adminLayoutMenuItems: MenuItem[] = [
 	},
 	{
 		type: 'single',
+		route: ROUTES.admin.companies.route,
+		title: i18n.t(Translation.SIDEBAR_MENU_COMPANIES),
+		icon: Companies,
+		roles: listAdminRoles,
+	},
+	{
+		type: 'single',
 		route: ROUTES.admin.tasks.route,
 		title: i18n.t(Translation.SIDEBAR_MENU_TASKS),
 		icon: TasksIcon,
@@ -348,14 +358,23 @@ export const router = createBrowserRouter([
 				element: <SpecializationDetailPage />,
 			},
 			{
+				path: ROUTES.admin.topics.route,
+				element: <Outlet />,
+				children: [
+					{
+						index: true,
+						element: <TopicsPage />,
+					},
+					{
+						path: ROUTES.admin.topics.create.route,
+						element: <TopicCreatePage />,
+					},
+				],
+			},
+			{
 				path: ROUTES.admin.resources.route,
 				element: <ResourcesAdminPage />,
 			},
-			{
-				path: ROUTES.admin.topics.page,
-				element: <TopicsPage />,
-			},
-
 			{
 				path: ROUTES.admin.skills.route,
 				element: <Outlet />,
@@ -415,6 +434,16 @@ export const router = createBrowserRouter([
 					{
 						path: ROUTES.admin.collections.details.route,
 						element: <AdminCollectionPage />,
+					},
+				],
+			},
+			{
+				path: ROUTES.admin.companies.route,
+				element: <Outlet />,
+				children: [
+					{
+						index: true,
+						element: <CompaniesPage />,
 					},
 				],
 			},
