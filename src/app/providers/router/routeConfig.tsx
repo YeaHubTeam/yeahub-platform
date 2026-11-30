@@ -36,7 +36,6 @@ import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
 import { CompaniesPage } from '@/pages/admin/company/companies';
 import { FeatureFlagCreatePage, FeatureFlagsPage } from '@/pages/admin/featureFlag';
-import { FeatureFlagsPage } from '@/pages/admin/featureFlag';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
 import { QuestionCreatePage } from '@/pages/admin/question/questionCreate';
 import { QuestionCreateMultiplePage } from '@/pages/admin/question/questionCreateMultiple';
