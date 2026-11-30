@@ -10,17 +10,12 @@ import { Button } from '@/shared/ui/Button';
 
 import styles from './FormCancelButton.module.css';
 
-type FormCancelButtonProps = Pick<
-	ComponentProps<typeof Button>,
-	'className' | 'disabled' | 'size'
-> & {
-	label?: Translation;
-};
+type FormCancelButtonProps = Pick<ComponentProps<typeof Button>, 'className' | 'disabled' | 'size'>;
+
 export const FormCancelButton = ({
 	className,
 	disabled,
 	size = 'large',
-	label = Translation.RESET,
 }: FormCancelButtonProps) => {
 	const { isOpen, onOpen, onClose } = useModal();
 	const {
@@ -45,7 +40,7 @@ export const FormCancelButton = ({
 					variant="destructive-secondary"
 					onClick={onOpen}
 				>
-					{t(label)}
+					{t(Translation.RESET)}
 				</Button>
 			)}
 

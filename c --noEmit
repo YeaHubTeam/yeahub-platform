@@ -1,0 +1,46 @@
+[1mdiff --git a/src/pages/admin/user/userEdit/ui/UserEditPage/UserEditPage.tsx b/src/pages/admin/user/userEdit/ui/UserEditPage/UserEditPage.tsx[m
+[1mindex 1438fb4e..bd793164 100644[m
+[1m--- a/src/pages/admin/user/userEdit/ui/UserEditPage/UserEditPage.tsx[m
+[1m+++ b/src/pages/admin/user/userEdit/ui/UserEditPage/UserEditPage.tsx[m
+[36m@@ -66,7 +66,7 @@[m [mconst UserEditPage = () => {[m
+ 					<Flex align="center" gap="8" style={{ marginBottom: 24 }}>[m
+ 						<BackButton />[m
+ 						<Flex style={{ marginLeft: 'auto', gap: '16px' }}>[m
+[31m-							<FormCancelButton label={Translation.CANCEL} />[m
+[32m+[m							[32m<FormCancelButton />[m
+ 							<Button type="submit">{t(Translation.SAVE)}</Button>[m
+ 						</Flex>[m
+ 					</Flex>[m
+[1mdiff --git a/src/shared/ui/FormCancelButton/FormCancelButton.tsx b/src/shared/ui/FormCancelButton/FormCancelButton.tsx[m
+[1mindex 284e8c83..778c70e0 100644[m
+[1m--- a/src/shared/ui/FormCancelButton/FormCancelButton.tsx[m
+[1m+++ b/src/shared/ui/FormCancelButton/FormCancelButton.tsx[m
+[36m@@ -10,17 +10,12 @@[m [mimport { Button } from '@/shared/ui/Button';[m
+ [m
+ import styles from './FormCancelButton.module.css';[m
+ [m
+[31m-type FormCancelButtonProps = Pick<[m
+[31m-	ComponentProps<typeof Button>,[m
+[31m-	'className' | 'disabled' | 'size'[m
+[31m-> & {[m
+[31m-	label?: Translation;[m
+[31m-};[m
+[32m+[m[32mtype FormCancelButtonProps = Pick<ComponentProps<typeof Button>, 'className' | 'disabled' | 'size'>;[m
+[32m+[m
+ export const FormCancelButton = ({[m
+ 	className,[m
+ 	disabled,[m
+ 	size = 'large',[m
+[31m-	label = Translation.RESET,[m
+ }: FormCancelButtonProps) => {[m
+ 	const { isOpen, onOpen, onClose } = useModal();[m
+ 	const {[m
+[36m@@ -45,7 +40,7 @@[m [mexport const FormCancelButton = ({[m
+ 					variant="destructive-secondary"[m
+ 					onClick={onOpen}[m
+ 				>[m
+[31m-					{t(label)}[m
+[32m+[m					[32m{t(Translation.RESET)}[m
+ 				</Button>[m
+ 			)}[m
+ [m

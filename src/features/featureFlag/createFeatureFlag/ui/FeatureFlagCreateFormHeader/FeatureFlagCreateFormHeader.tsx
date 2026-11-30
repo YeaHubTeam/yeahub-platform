@@ -15,19 +15,15 @@ export const FeatureFlagCreateFormHeader = () => {
 	const { handleSubmit } = useFormContext<CreateFeatureFlagFormValues>();
 	const { t } = useTranslation(i18Namespace.translation);
 
-	const onSubmit = async (data: CreateFeatureFlagFormValues) => {
-		try {
-			await createFeatureFlag(data).unwrap();
-		} catch {
-			return;
-		}
+	const onSubmit = (data: CreateFeatureFlagFormValues) => {
+		createFeatureFlag(data);
 	};
 
 	return (
 		<Flex align="center" gap="8" justify="between">
 			<BackButton />
 			<Flex gap="10" justify="between">
-				<FormCancelButton disabled={isLoading} label={Translation.CANCEL} />
+				<FormCancelButton disabled={isLoading} />
 				<Button disabled={isLoading} onClick={handleSubmit(onSubmit)}>
 					{t(Translation.SAVE)}
 				</Button>

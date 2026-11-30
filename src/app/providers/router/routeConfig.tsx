@@ -33,7 +33,8 @@ import { CollectionCreatePage } from '@/pages/admin/collection/collectionCreate'
 import { CollectionPage as AdminCollectionPage } from '@/pages/admin/collection/collectionDetail';
 import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
-import { FeatureFlagCreatePage, FeatureFlagsPage } from '@/pages/admin/featureFlag';
+import { FeatureFlagCreatePage } from '@/pages/admin/featureFlag/featureFlagCreate';
+import { FeatureFlagsPage } from '@/pages/admin/featureFlag/featureFlags';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
 import { QuestionCreatePage } from '@/pages/admin/question/questionCreate';
 import { QuestionCreateMultiplePage } from '@/pages/admin/question/questionCreateMultiple';
