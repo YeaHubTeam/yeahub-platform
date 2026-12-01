@@ -102,6 +102,7 @@ export const ROUTES = {
 				page: '/admin/tasks/:taskId',
 			},
 		},
+
 		featureFlags: {
 			route: 'feature-flags',
 			page: '/admin/feature-flags',
