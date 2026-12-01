@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { i18Namespace, Resources, ROUTES } from '@/shared/config';
-import { route } from '@/shared/libs';
+import { route, useAppSelector } from '@/shared/libs';
 import { TableCellEntityList } from '@/shared/ui/TableCellEntityList';
 import { TableCellLink } from '@/shared/ui/TableCellLink';
 import { TableV2 } from '@/shared/ui/TableV2';
 import type { TableColumn, TableRowId } from '@/shared/ui/TableV2';
 
-import type { Resource } from '@/entities/resource';
+import { getIsAdmin, getUserId } from '@/entities/profile';
+import { type Resource, useDeleteResourceMutation } from '@/entities/resource';
 
 interface ResourcesAdminTableProps {
 	resources: Resource[];
@@ -16,6 +17,9 @@ interface ResourcesAdminTableProps {
 
 export const ResourcesAdminTable = ({ resources }: ResourcesAdminTableProps) => {
 	const { t } = useTranslation(i18Namespace.resources);
+	const [deleteResource] = useDeleteResourceMutation();
+	const currentUserId = useAppSelector(getUserId);
+	const isAdmin = useAppSelector(getIsAdmin);
 
 	const columns: TableColumn<Resource>[] = [
 		{
@@ -86,7 +90,11 @@ export const ResourcesAdminTable = ({ resources }: ResourcesAdminTableProps) => 
 			columns={columns}
 			selectedRowIds={selectedRowIds}
 			onSelectedRowIdsChange={setSelectedRowIds}
-			actions={['copy']}
+			actions={['delete', 'copy']}
+			isRowSelectionDisabled={(row) =>
+				!(isAdmin || (currentUserId !== '' && currentUserId === row.createdBy.id))
+			}
+			onDelete={(id) => deleteResource(String(id))}
 		/>
 	);
 };
