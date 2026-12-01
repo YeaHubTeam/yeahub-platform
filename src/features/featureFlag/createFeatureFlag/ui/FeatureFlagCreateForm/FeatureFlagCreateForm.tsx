@@ -28,11 +28,11 @@ export const FeatureFlagCreateForm = () => {
 		defaultValues,
 	});
 
-	const { isDirty, isSubmitting } = methods.formState;
+	const { isDirty, isSubmitted, isSubmitting } = methods.formState;
 
 	return (
 		<FormProvider {...methods}>
-			<LeavingPageBlocker isBlocked={isDirty && !isSubmitting}>
+			<LeavingPageBlocker isBlocked={isDirty && !isSubmitted && !isSubmitting}>
 				<Flex componentType="main" direction="column" gap="24">
 					<FeatureFlagCreateFormHeader />
 					<Card className={styles.content}>

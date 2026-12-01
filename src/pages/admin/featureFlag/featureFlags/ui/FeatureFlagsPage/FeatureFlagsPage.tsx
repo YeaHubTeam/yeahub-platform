@@ -9,6 +9,7 @@ import { Flex } from '@/shared/ui/Flex';
 
 import { useGetFeatureFlagsListQuery } from '@/entities/featureFlag';
 
+import { DeleteFeatureFlagsButton } from '@/features/featureFlag/deleteFeatureFlags';
 import {
 	FEATURE_FLAGS_DEFAULT_FILTERS,
 	FeatureFlagsFilters,
@@ -91,6 +92,13 @@ const FeatureFlagsPage = () => {
 				<Flex componentType="main" direction="column" gap="24">
 					<SearchSection
 						to="create"
+						showRemoveButton={selectedFlags.length > 0}
+						renderRemoveButton={() => (
+							<DeleteFeatureFlagsButton
+								featureFlagsToRemove={selectedFlags}
+								onSuccess={() => setSelectedFlags([])}
+							/>
+						)}
 						renderFilter={() => (
 							<FeatureFlagsFilters
 								filters={filters}
