@@ -505,6 +505,30 @@
 				"topic": {
 					"title.conflict": "A topic with the same title already exists for this skill"
 				}
+			},
+			"delete": {
+				"success": "Topic successfully deleted",
+				"failed": "Failed to delete topic",
+				"not_found": "Topic not found",
+				"auth": {
+					"unauthorized": "Authentication error",
+					"user": {
+						"verified": "Route is available for verified users only"
+					},
+					"roles": {
+						"author_can_change_only_own": "Author can change only own data"
+					}
+				},
+				"question": {
+					"constraint": {
+						"foreign_key_violation": "Cannot delete topic because it is referenced by some question"
+					}
+				},
+				"topic": {
+					"constraint": {
+						"foreign_key_violation": "Cannot delete topic because it is referenced by other entities"
+					}
+				}
 			}
 		},
 		"specializations": {
