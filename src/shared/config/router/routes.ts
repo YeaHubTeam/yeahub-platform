@@ -82,6 +82,10 @@ export const ROUTES = {
 				page: '/admin/collections/:collectionId/edit',
 			},
 		},
+		companies: {
+			route: 'companies',
+			page: '/admin/companies',
+		},
 		tasks: {
 			route: 'tasks',
 			page: '/admin/tasks',
@@ -96,6 +100,28 @@ export const ROUTES = {
 			details: {
 				route: ':taskId',
 				page: '/admin/tasks/:taskId',
+			},
+		},
+
+		featureFlags: {
+			route: 'feature-flags',
+			page: '/admin/feature-flags',
+			create: { route: 'create', page: '/admin/feature-flags/create' },
+			details: {
+				route: ':featureFlagId',
+				page: '/admin/feature-flags/:featureFlagId',
+			},
+			edit: {
+				route: ':featureFlagId/edit',
+				page: '/admin/feature-flags/:featureFlagId/edit',
+			},
+		},
+		resources: {
+			route: 'resources',
+			page: '/admin/resources',
+			create: {
+				route: 'create',
+				page: '/admin/resources/create',
 			},
 		},
 		topics: {

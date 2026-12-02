@@ -2,9 +2,11 @@ import { createBrowserRouter, Outlet } from 'react-router-dom';
 
 import CareerIcon from '@/shared/assets/icons/career.svg';
 import Collection from '@/shared/assets/icons/collection.svg';
+import Companies from '@/shared/assets/icons/companies.svg';
 import Crown from '@/shared/assets/icons/crown.svg';
 import CursorSquare from '@/shared/assets/icons/cursorSquare.svg';
 import EducationIcon from '@/shared/assets/icons/education.svg';
+import FlagIcon from '@/shared/assets/icons/flag.svg';
 import Home from '@/shared/assets/icons/home.svg';
 import InterviewIcon from '@/shared/assets/icons/interview.svg';
 import TasksIcon from '@/shared/assets/icons/lifeBuoy.svg';
@@ -32,12 +34,16 @@ import { CollectionCreatePage } from '@/pages/admin/collection/collectionCreate'
 import { CollectionPage as AdminCollectionPage } from '@/pages/admin/collection/collectionDetail';
 import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
+import { CompaniesPage } from '@/pages/admin/company/companies';
+import { FeatureFlagCreatePage } from '@/pages/admin/featureFlag/featureFlagCreate';
+import { FeatureFlagsPage } from '@/pages/admin/featureFlag/featureFlags';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
 import { QuestionCreatePage } from '@/pages/admin/question/questionCreate';
 import { QuestionCreateMultiplePage } from '@/pages/admin/question/questionCreateMultiple';
 import { QuestionPage as AdminQuestionPage } from '@/pages/admin/question/questionDetail';
 import { QuestionEditPage } from '@/pages/admin/question/questionEdit';
 import { QuestionsTablePage } from '@/pages/admin/question/questions';
+import { ResourcesAdminPage } from '@/pages/admin/resource/resources';
 import { SkillCreatePage } from '@/pages/admin/skill/skillCreate';
 import { SkillDetailPage } from '@/pages/admin/skill/skillDetail';
 import { SkillEditPage } from '@/pages/admin/skill/skillEdit';
@@ -54,6 +60,7 @@ import { TestQuestionCreatePage } from '@/pages/admin/testQuestion/testQuestionC
 import { TestQuestionDetailPage } from '@/pages/admin/testQuestion/testQuestionDetail';
 import { TestQuestionEditPage } from '@/pages/admin/testQuestion/testQuestionEdit';
 import { TestQuestionsPage } from '@/pages/admin/testQuestion/testQuestions';
+import { TopicCreatePage } from '@/pages/admin/topic/topicCreate';
 import { TopicsPage } from '@/pages/admin/topic/topics';
 import { UserDetailPage } from '@/pages/admin/user/userDetail';
 import { UserEditPage } from '@/pages/admin/user/userEdit';
@@ -268,10 +275,31 @@ const adminLayoutMenuItems: MenuItem[] = [
 	},
 	{
 		type: 'single',
+		route: ROUTES.admin.companies.route,
+		title: i18n.t(Translation.SIDEBAR_MENU_COMPANIES),
+		icon: Companies,
+		roles: listAdminRoles,
+	},
+	{
+		type: 'single',
 		route: ROUTES.admin.tasks.route,
 		title: i18n.t(Translation.SIDEBAR_MENU_TASKS),
 		icon: TasksIcon,
 		roles: listAdminRoles,
+	},
+	{
+		type: 'single',
+		route: ROUTES.admin.resources.route,
+		title: i18n.t(Translation.SIDEBAR_MENU_WIKI_RESOURCES_TITLE),
+		icon: ResourcesIcon,
+		roles: listAdminRoles,
+	},
+	{
+		type: 'single',
+		route: ROUTES.admin.featureFlags.route,
+		title: i18n.t(Translation.SIDEBAR_MENU_FEATURE_FLAGS),
+		icon: FlagIcon,
+		roles: ['admin'],
 	},
 	{
 		type: 'single',
@@ -332,8 +360,22 @@ export const router = createBrowserRouter([
 				element: <SpecializationDetailPage />,
 			},
 			{
-				path: ROUTES.admin.topics.page,
-				element: <TopicsPage />,
+				path: ROUTES.admin.topics.route,
+				element: <Outlet />,
+				children: [
+					{
+						index: true,
+						element: <TopicsPage />,
+					},
+					{
+						path: ROUTES.admin.topics.create.route,
+						element: <TopicCreatePage />,
+					},
+				],
+			},
+			{
+				path: ROUTES.admin.resources.route,
+				element: <ResourcesAdminPage />,
 			},
 			{
 				path: ROUTES.admin.skills.route,
@@ -398,6 +440,16 @@ export const router = createBrowserRouter([
 				],
 			},
 			{
+				path: ROUTES.admin.companies.route,
+				element: <Outlet />,
+				children: [
+					{
+						index: true,
+						element: <CompaniesPage />,
+					},
+				],
+			},
+			{
 				path: ROUTES.admin.tasks.route,
 				element: <Outlet />,
 				children: [
@@ -417,6 +469,14 @@ export const router = createBrowserRouter([
 						path: ROUTES.admin.tasks.details.route,
 						element: <AdminTaskPage />,
 					},
+				],
+			},
+			{
+				path: ROUTES.admin.featureFlags.route,
+				element: <Outlet />,
+				children: [
+					{ index: true, element: <FeatureFlagsPage /> },
+					{ path: ROUTES.admin.featureFlags.create.route, element: <FeatureFlagCreatePage /> },
 				],
 			},
 			{
