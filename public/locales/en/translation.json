@@ -394,6 +394,29 @@
 				}
 			}
 		},
+		"testQuestions": {
+			"create": {
+				"success": "Test question created successfully",
+				"failed": "Failed to create a test question",
+				"auth": {
+					"unauthorized": "The user is not authorized",
+					"user": {
+						"verified": "Access only for verified users"
+					},
+					"roles": {
+						"admin.or.author.required": "Not enough rights"
+					}
+				},
+				"invalid.reference": "Specialization or skill from request does not exist",
+				"specialization.not.found": "Specializations not found",
+				"skill.not.found": "Skills not found",
+				"title.conflict": "Test question with the same title already exists"
+			},
+			"delete": {
+				"success": "Test question deleted successfully",
+				"failed": "Failed to delete a test question"
+			}
+		},
 		"skills": {
 			"create": {
 				"success": "Skill created successfully",

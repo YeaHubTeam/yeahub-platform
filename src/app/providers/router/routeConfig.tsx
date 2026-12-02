@@ -57,6 +57,8 @@ import { TaskPage as AdminTaskPage } from '@/pages/admin/task/taskDetail';
 import { TaskEditPage } from '@/pages/admin/task/taskEdit';
 import { TasksTablePage } from '@/pages/admin/task/tasks';
 import { TestQuestionCreatePage } from '@/pages/admin/testQuestion/testQuestionCreate';
+import { TestQuestionDetailPage } from '@/pages/admin/testQuestion/testQuestionDetail';
+import { TestQuestionEditPage } from '@/pages/admin/testQuestion/testQuestionEdit';
 import { TestQuestionsPage } from '@/pages/admin/testQuestion/testQuestions';
 import { TopicCreatePage } from '@/pages/admin/topic/topicCreate';
 import { TopicsPage } from '@/pages/admin/topic/topics';
@@ -484,6 +486,14 @@ export const router = createBrowserRouter([
 			{
 				path: ROUTES.admin.testQuestions.create.page,
 				element: <TestQuestionCreatePage />,
+			},
+			{
+				path: ROUTES.admin.testQuestions.edit.page,
+				element: <TestQuestionEditPage />,
+			},
+			{
+				path: ROUTES.admin.testQuestions.details.page,
+				element: <TestQuestionDetailPage />,
 			},
 			{
 				path: '*',
