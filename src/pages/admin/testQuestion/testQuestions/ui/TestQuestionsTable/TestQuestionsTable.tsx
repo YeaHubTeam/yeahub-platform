@@ -11,6 +11,8 @@ import { Text } from '@/shared/ui/Text';
 
 import { TestQuestion } from '@/entities/testQuestion';
 
+import { useDeleteTestQuestionMutation } from '@/features/testQuestion/deleteTestQuestion';
+
 const SKILL_SHOW_COUNT = 4;
 const SPECIALIZATION_SHOW_COUNT = 2;
 
@@ -40,6 +42,7 @@ export const TestQuestionsTable = ({
 	onSelectTestQuestions,
 }: TestQuestionsTableProps) => {
 	const { t } = useTranslation(i18Namespace.testQuestions);
+	const [deleteTestQuestion] = useDeleteTestQuestionMutation();
 
 	const tableData: TestQuestionTableRow[] = testQuestions.map((testQuestion) => ({
 		id: testQuestion.id,
@@ -161,7 +164,9 @@ export const TestQuestionsTable = ({
 			columns={columns}
 			selectedRowIds={selectedRowIds}
 			onSelectedRowIdsChange={onSelectedRowIdsChange}
-			actions={['copy']}
+			actions={['detail', 'edit', 'delete', 'copy']}
+			entity="testQuestions"
+			onDelete={(id) => deleteTestQuestion(Number(id))}
 		/>
 	);
 };

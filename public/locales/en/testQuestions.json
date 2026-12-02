@@ -2,6 +2,21 @@
 	"title": {
 		"short": "Question"
 	},
+	"description": {
+		"title": "Description"
+	},
+	"status": {
+		"title": "Status",
+		"public": "Public",
+		"draft": "Draft"
+	},
+	"keywords": {
+		"title": "Keywords"
+	},
+	"variants": {
+		"title": "Variants",
+		"correct": "Correct"
+	},
 	"specialization": {
 		"title": "Specialization"
 	},

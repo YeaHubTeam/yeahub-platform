@@ -2,6 +2,21 @@
 	"title": {
 		"short": "Вопрос"
 	},
+	"description": {
+		"title": "Описание"
+	},
+	"status": {
+		"title": "Статус",
+		"public": "Опубликован",
+		"draft": "Черновик"
+	},
+	"keywords": {
+		"title": "Ключевые слова"
+	},
+	"variants": {
+		"title": "Варианты",
+		"correct": "Верный"
+	},
 	"specialization": {
 		"title": "Специализация"
 	},

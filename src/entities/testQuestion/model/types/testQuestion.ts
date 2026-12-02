@@ -65,3 +65,11 @@ export interface GetTestQuestionsListParamsRequest {
 }
 
 export type GetTestQuestionsListResponse = Response<TestQuestion[]>;
+
+export type GetTestQuestionKeywordsResponse = Response<string[]>;
+
+export interface GetTestQuestionKeywordsParamsRequest {
+	page?: number;
+	limit?: number;
+	title?: string;
+}
