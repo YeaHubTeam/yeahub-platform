@@ -123,6 +123,10 @@ export const ROUTES = {
 				route: 'create',
 				page: '/admin/resources/create',
 			},
+			details: {
+				route: ':resourceId',
+				page: '/admin/resources/:resourceId',
+			},
 		},
 		topics: {
 			route: 'topics',
