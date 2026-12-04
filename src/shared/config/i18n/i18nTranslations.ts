@@ -352,6 +352,8 @@ export enum Translation {
 
 	DATE_TODAY = 'date.today',
 	DATE_YESTERDAY = 'date.yesterday',
+
+	TOP_USERS_TITLE = 'top.users.title',
 }
 
 export enum Profile {
