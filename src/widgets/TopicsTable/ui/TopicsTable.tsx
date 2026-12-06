@@ -2,9 +2,13 @@ import { useCallback, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { i18Namespace, ROUTES, Topics, Translation } from '@/shared/config';
-import { route, SelectedAdminEntities } from '@/shared/libs';
+import { route, SelectedAdminEntities, useAppSelector } from '@/shared/libs';
 import { TableCellLink } from '@/shared/ui/TableCellLink';
 import { type TableColumn, type TableRowId, TableV2 } from '@/shared/ui/TableV2';
+
+import { getIsAdmin, getProfileId } from '@/entities/profile';
+
+import { useDeleteTopicMutation } from '@/features/topic/deleteTopic';
 
 import { TopicsTableItem } from '../lib/mapTopicsToTableItems';
 
@@ -16,6 +20,7 @@ interface TopicsTableProps {
 
 export const TopicsTable = ({ topics, selectedTopics, onSelectTopics }: TopicsTableProps) => {
 	const { t } = useTranslation([i18Namespace.topic, i18Namespace.translation]);
+	const [deleteTopic] = useDeleteTopicMutation();
 
 	const columns: Array<TableColumn<TopicsTableItem>> = [
 		{
@@ -55,6 +60,18 @@ export const TopicsTable = ({ topics, selectedTopics, onSelectTopics }: TopicsTa
 		},
 	];
 
+	const isAdmin = useAppSelector(getIsAdmin);
+	const profileId = useAppSelector(getProfileId);
+
+	const isRowSelectionDisabled = useCallback(
+		(row: TopicsTableItem) => {
+			if (isAdmin) return false;
+			if (!profileId || !row.author?.id) return true;
+			return profileId !== String(row.author.id);
+		},
+		[isAdmin, profileId],
+	);
+
 	const selectedRowIds = selectedTopics?.map((topic) => topic.id);
 
 	const selectedById = useMemo(() => {
@@ -86,8 +103,10 @@ export const TopicsTable = ({ topics, selectedTopics, onSelectTopics }: TopicsTa
 			columns={columns}
 			selectedRowIds={selectedRowIds}
 			onSelectedRowIdsChange={onSelectedRowIdsChange}
-			actions={['copy']}
+			isRowSelectionDisabled={isRowSelectionDisabled}
+			actions={['copy', 'edit', 'delete']}
 			entity="topics"
+			onDelete={(id) => deleteTopic(Number(id))}
 		/>
 	);
 };

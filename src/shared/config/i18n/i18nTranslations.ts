@@ -354,6 +354,14 @@ export enum Translation {
 	TOAST_TOPIC_CREATE_AUTH_USER_VERIFIED = 'toast.topics.create.auth.user.verified',
 	TOAST_TOPIC_CREATE_AUTH_ROLES_ADMIN_OR_AUTHOR_REQUIRED = 'toast.topics.create.auth.roles.admin.or.author.required',
 	TOAST_TOPIC_CREATE_TITLE_CONFLICT = 'toast.topics.create.topic.title.conflict',
+	TOAST_TOPIC_DELETE_SUCCESS = 'toast.topics.delete.success',
+	TOAST_TOPIC_DELETE_FAILED = 'toast.topics.delete.failed',
+	TOAST_TOPIC_DELETE_NOT_FOUND = 'toast.topics.delete.not_found',
+	TOAST_TOPIC_DELETE_AUTH_UNAUTHORIZED = 'toast.topics.delete.auth.unauthorized',
+	TOAST_TOPIC_DELETE_AUTH_USER_VERIFIED = 'toast.topics.delete.auth.user.verified',
+	TOAST_TOPIC_DELETE_AUTH_ROLES_AUTHOR_CAN_CHANGE_ONLY_OWN = 'toast.topics.delete.auth.roles.author_can_change_only_own',
+	TOAST_TOPIC_DELETE_QUESTION_CONSTRAINT_FOREIGN_KEY_VIOLATION = 'toast.topics.delete.question.constraint.foreign_key_violation',
+	TOAST_TOPIC_DELETE_TOPIC_CONSTRAINT_FOREIGN_KEY_VIOLATION = 'toast.topics.delete.topic.constraint.foreign_key_violation',
 
 	/* Live Coding */
 	TASKS_TITLE = 'tasks.title',
