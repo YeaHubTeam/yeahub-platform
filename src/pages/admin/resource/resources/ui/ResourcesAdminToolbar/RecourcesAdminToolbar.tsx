@@ -1,6 +1,3 @@
-import { useScreenSize } from '@/shared/libs';
-import { Flex } from '@/shared/ui/Flex';
-
 import { ResourcesFilterParams, ResourcesFilters } from '@/features/resources/filterResources';
 
 import { SearchSection } from '@/widgets/SearchSection';
@@ -32,8 +29,6 @@ export const ResourcesAdminToolbar = ({
 	hasDrawerFilters,
 	onChangeIsMy,
 }: ResourcesAdminToolbarProps) => {
-	const { isSmallScreen } = useScreenSize();
-
 	return (
 		<SearchSection
 			searchValue={searchValue}
@@ -51,7 +46,7 @@ export const ResourcesAdminToolbar = ({
 					onChangeIsMy={onChangeIsMy}
 				/>
 			)}
-			to={() => <Flex direction={isSmallScreen ? 'column' : 'row'} gap="10"></Flex>}
+			to="create"
 		/>
 	);
 };

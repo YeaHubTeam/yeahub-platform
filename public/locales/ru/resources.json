@@ -72,5 +72,6 @@
 		}
 	},
 	"add.resource.title": "Создание ресурса",
-	"author.placeholder": "Выберите автора"
+	"author.placeholder": "Выберите автора",
+	"create.page.title": "Создание ресурса"
 }
