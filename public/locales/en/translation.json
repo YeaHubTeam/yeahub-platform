@@ -183,7 +183,7 @@
 		},
 		"privacy": "You must agree to these terms and conditions",
 		"file": {
-			"size": "Large file size",
+			"size": "The file is too large.",
 			"type": "Invalid file format"
 		},
 		"link": "Links forbidden",
@@ -227,6 +227,21 @@
 	},
 	"toast": {
 		"resources": {
+			"create": {
+				"success": "Resource successfully created",
+				"failed": "Failed to create resource",
+				"auth": {
+					"unauthorized": "Authorization required",
+					"user.verified": "Account verification required"
+				},
+				"skill.not.found": "Skill not found",
+				"specialization.not.found": "Specialization not found",
+				"type.not.found": "Resource type not found",
+				"tinify": {
+					"compress.failed": "Failed to compress image",
+					"resize.failed": "Failed to resize image"
+				}
+			},
 			"delete": {
 				"single": {
 					"failed": "Failed to delete the resource",

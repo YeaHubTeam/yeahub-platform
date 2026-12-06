@@ -49,21 +49,20 @@ export const ResourceForm = ({ readonly }: ResourceFormProps) => {
 	return (
 		<Flex direction="column" gap="60" className={styles.wrapper}>
 			<Flex direction="column" gap="8" className={styles['form-field']}>
-				<Text variant="body4" color="black-800">
-					{t(Marketplace.NAME_SHORT)}
-				</Text>
 				<div className={styles.form}>
-					<FormControl name="name" control={control} label={t(Marketplace.NAME_LABEL)}>
-						{(field, hasError) => (
-							<TextArea
-								{...field}
-								state={hasError ? 'error' : 'default'}
-								className={styles.name}
-								placeholder={t(Marketplace.NAME_LABEL)}
-								disabled={readonly}
-							/>
-						)}
-					</FormControl>
+					<FormField label={t(Marketplace.NAME_SHORT)} description={t(Marketplace.NAME_LABEL)}>
+						<FormControl name="name" control={control}>
+							{(field, hasError) => (
+								<Input
+									{...field}
+									size="L"
+									aria-label={t(Marketplace.NAME_SHORT)}
+									error={hasError}
+									disabled={readonly}
+								/>
+							)}
+						</FormControl>
+					</FormField>
 				</div>
 			</Flex>
 			<Flex direction="column" gap="8" className={styles['form-field']}>
@@ -93,6 +92,7 @@ export const ResourceForm = ({ readonly }: ResourceFormProps) => {
 					removeImage={removeImage}
 					changeImage={changeImage}
 					initialSrc={previewImg}
+					maxMBSize={0.15}
 					disabled={readonly}
 				/>
 			</FormField>
