@@ -724,6 +724,11 @@
 				"success": "Feature flag deleted successfully",
 				"error": "Failed to delete feature flag",
 				"notFound": "Feature flag not found"
+			},
+			"edit": {
+				"success": "Feature flag updated successfully",
+				"error": "Failed to update feature flag",
+				"notFound": "Feature flag not found"
 			}
 		}
 	},

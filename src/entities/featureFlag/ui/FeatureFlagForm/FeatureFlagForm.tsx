@@ -18,7 +18,11 @@ import { CreateOrEditFeatureFlagFormValues } from '../../model/types/featureFlag
 
 import styles from './FeatureFlagForm.module.css';
 
-export const FeatureFlagForm = () => {
+interface FeatureFlagFormProps {
+	isEdit?: boolean;
+}
+
+export const FeatureFlagForm = ({ isEdit }: FeatureFlagFormProps) => {
 	const { t } = useTranslation(i18Namespace.featureFlags);
 	const { control } = useFormContext<CreateOrEditFeatureFlagFormValues>();
 	const { data: roles = [] } = useGetUserRolesListQuery();
@@ -26,7 +30,7 @@ export const FeatureFlagForm = () => {
 	return (
 		<Flex direction="column" className={styles.wrapper}>
 			<Text variant="body6" className={styles['title-form']}>
-				{t(FeatureFlagsTranslation.FORM_TITLE)}
+				{t(isEdit ? FeatureFlagsTranslation.FORM_EDIT_TITLE : FeatureFlagsTranslation.FORM_TITLE)}
 			</Text>
 			<Flex direction="column" gap="40">
 				<FormField

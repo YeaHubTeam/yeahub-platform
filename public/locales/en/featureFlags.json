@@ -16,6 +16,7 @@
 	},
 	"form": {
 		"title": "Create Feature Flag",
+		"editTitle": "Edit Feature Flag",
 		"flag": {
 			"label": "Flag",
 			"description": "Add a flag",

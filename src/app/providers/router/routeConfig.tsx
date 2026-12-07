@@ -36,6 +36,7 @@ import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
 import { CompaniesPage } from '@/pages/admin/company/companies';
 import { FeatureFlagCreatePage } from '@/pages/admin/featureFlag/featureFlagCreate';
+import { FeatureFlagEditPage } from '@/pages/admin/featureFlag/featureFlagEdit';
 import { FeatureFlagsPage } from '@/pages/admin/featureFlag/featureFlags';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
 import { QuestionCreatePage } from '@/pages/admin/question/questionCreate';
@@ -475,6 +476,7 @@ export const router = createBrowserRouter([
 				children: [
 					{ index: true, element: <FeatureFlagsPage /> },
 					{ path: ROUTES.admin.featureFlags.create.route, element: <FeatureFlagCreatePage /> },
+					{ path: ROUTES.admin.featureFlags.edit.route, element: <FeatureFlagEditPage /> },
 				],
 			},
 			{
