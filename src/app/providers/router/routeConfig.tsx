@@ -44,6 +44,7 @@ import { QuestionCreateMultiplePage } from '@/pages/admin/question/questionCreat
 import { QuestionPage as AdminQuestionPage } from '@/pages/admin/question/questionDetail';
 import { QuestionEditPage } from '@/pages/admin/question/questionEdit';
 import { QuestionsTablePage } from '@/pages/admin/question/questions';
+import { ResourceCreatePage } from '@/pages/admin/resource/resourceCreate';
 import { ResourcesAdminPage } from '@/pages/admin/resource/resources';
 import { SkillCreatePage } from '@/pages/admin/skill/skillCreate';
 import { SkillDetailPage } from '@/pages/admin/skill/skillDetail';
@@ -374,7 +375,17 @@ export const router = createBrowserRouter([
 			},
 			{
 				path: ROUTES.admin.resources.route,
-				element: <ResourcesAdminPage />,
+				element: <Outlet />,
+				children: [
+					{
+						index: true,
+						element: <ResourcesAdminPage />,
+					},
+					{
+						path: ROUTES.admin.resources.create.route,
+						element: <ResourceCreatePage />,
+					},
+				],
 			},
 			{
 				path: ROUTES.admin.skills.route,
@@ -474,10 +485,9 @@ export const router = createBrowserRouter([
 				path: ROUTES.admin.featureFlags.route,
 				element: <Outlet />,
 				children: [
-					{ index: true, element: <FeatureFlagsPage /> },
-					{ path: ROUTES.admin.featureFlags.create.route, element: <FeatureFlagCreatePage /> },
-					{ path: ROUTES.admin.featureFlags.edit.route, element: <FeatureFlagEditPage /> },
-				],
+			{ index: true, element: <FeatureFlagsPage /> },
+{ path: ROUTES.admin.featureFlags.create.route, element: <FeatureFlagCreatePage /> },
+{ path: ROUTES.admin.featureFlags.edit.route, element: <FeatureFlagEditPage /> },
 			},
 			{
 				path: ROUTES.admin.testQuestions.route,

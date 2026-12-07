@@ -23,6 +23,7 @@ interface FeatureFlagFormProps {
 }
 
 export const FeatureFlagForm = ({ isEdit }: FeatureFlagFormProps) => {
+export const FeatureFlagForm = () => {
 	const { t } = useTranslation(i18Namespace.featureFlags);
 	const { control } = useFormContext<CreateOrEditFeatureFlagFormValues>();
 	const { data: roles = [] } = useGetUserRolesListQuery();
@@ -30,8 +31,8 @@ export const FeatureFlagForm = ({ isEdit }: FeatureFlagFormProps) => {
 	return (
 		<Flex direction="column" className={styles.wrapper}>
 			<Text variant="body6" className={styles['title-form']}>
-				{t(isEdit ? FeatureFlagsTranslation.FORM_EDIT_TITLE : FeatureFlagsTranslation.FORM_TITLE)}
-			</Text>
+	      {t(isEdit ? FeatureFlagsTranslation.FORM_EDIT_TITLE : FeatureFlagsTranslation.FORM_TITLE)}
+      </Text>
 			<Flex direction="column" gap="40">
 				<FormField
 					label={t(FeatureFlagsTranslation.FORM_FLAG_LABEL)}

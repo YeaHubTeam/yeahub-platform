@@ -122,6 +122,11 @@
 		}
 	},
 	"modal": {
+		"resource": {
+			"delete": {
+				"confirmation": "Are you sure you want to delete this resource?"
+			}
+		},
 		"ny": {
 			"title": "Up to 50% discount on all tariffs",
 			"text": "Now you can connect any of the 4 tariffs with a discount of up to 50%. 2028 Select the appropriate format — for launch, growth or scaling — and fix a favorable price.",
@@ -178,7 +183,7 @@
 		},
 		"privacy": "You must agree to these terms and conditions",
 		"file": {
-			"size": "Large file size",
+			"size": "The file is too large.",
 			"type": "Invalid file format"
 		},
 		"link": "Links forbidden",
@@ -221,6 +226,51 @@
 		"task.detail": "More details"
 	},
 	"toast": {
+		"resources": {
+			"create": {
+				"success": "Resource successfully created",
+				"failed": "Failed to create resource",
+				"auth": {
+					"unauthorized": "Authorization required",
+					"user.verified": "Account verification required"
+				},
+				"skill.not.found": "Skill not found",
+				"specialization.not.found": "Specialization not found",
+				"type.not.found": "Resource type not found",
+				"tinify": {
+					"compress.failed": "Failed to compress image",
+					"resize.failed": "Failed to resize image"
+				}
+			},
+			"delete": {
+				"single": {
+					"failed": "Failed to delete the resource",
+					"success": "Resource successfully deleted"
+				},
+				"auth": {
+					"unauthorized": "You must be logged in",
+					"user": {
+						"verified": "You must verify your account"
+					},
+					"roles": {
+						"author": {
+							"can": {
+								"change": {
+									"only": {
+										"own": "You can only delete your own resources"
+									}
+								}
+							}
+						}
+					}
+				},
+				"catalog": {
+					"not": {
+						"found": "Resource not found"
+					}
+				}
+			}
+		},
 		"title": {
 			"success": "Success!",
 			"warning": "Warning!",
@@ -469,6 +519,30 @@
 				},
 				"topic": {
 					"title.conflict": "A topic with the same title already exists for this skill"
+				}
+			},
+			"delete": {
+				"success": "Topic successfully deleted",
+				"failed": "Failed to delete topic",
+				"not_found": "Topic not found",
+				"auth": {
+					"unauthorized": "Authentication error",
+					"user": {
+						"verified": "Route is available for verified users only"
+					},
+					"roles": {
+						"author_can_change_only_own": "Author can change only own data"
+					}
+				},
+				"question": {
+					"constraint": {
+						"foreign_key_violation": "Cannot delete topic because it is referenced by some question"
+					}
+				},
+				"topic": {
+					"constraint": {
+						"foreign_key_violation": "Cannot delete topic because it is referenced by other entities"
+					}
 				}
 			}
 		},
@@ -720,16 +794,16 @@
 				"forbidden": "Route is available for verified users!",
 				"alreadyExists": "Feature flag with this key already exists for the selected client type"
 			},
-			"delete": {
-				"success": "Feature flag deleted successfully",
-				"error": "Failed to delete feature flag",
-				"notFound": "Feature flag not found"
-			},
-			"edit": {
-				"success": "Feature flag updated successfully",
-				"error": "Failed to update feature flag",
-				"notFound": "Feature flag not found"
-			}
+		"delete": {
+    "success": "Feature flag deleted successfully",
+    "error": "Failed to delete feature flag",
+    "notFound": "Feature flag not found"
+},
+"edit": {
+    "success": "Feature flag updated successfully",
+    "error": "Failed to update feature flag",
+    "notFound": "Feature flag not found"
+}
 		}
 	},
 	"tooltip": {

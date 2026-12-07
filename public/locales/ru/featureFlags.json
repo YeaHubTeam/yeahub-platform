@@ -14,10 +14,14 @@
 		"enabledOn": "Включено",
 		"enabledOff": "Выключено"
 	},
-	"form": {
-		"title": "Создание фича флага",
-		"editTitle": "Редактирование фича флага",
-		"flag": { "label": "Флаг", "description": "Добавьте флаг", "placeholder": "Добавь флаг" },
+  "form": {
+    "title": "Создание фича флага",
+    "editTitle": "Редактирование фича флага",
+    "flag": {
+        "label": "Флаг",
+        "description": "Добавьте флаг",
+        "placeholder": "Добавь флаг"
+    },
 		"description": {
 			"label": "Описание",
 			"hint": "Добавьте описание",
