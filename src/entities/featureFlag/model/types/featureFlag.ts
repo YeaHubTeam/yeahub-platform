@@ -50,3 +50,9 @@ export type CreateOrEditFeatureFlagFormValues = Omit<
 > & {
 	roleIds: number[];
 };
+
+export interface GetFeatureFlagByIdParamsRequest {
+	featureFlagId: string;
+}
+
+export type GetFeatureFlagByIdResponse = FeatureFlagApiItem;

@@ -794,11 +794,16 @@
 				"forbidden": "Route is available for verified users!",
 				"alreadyExists": "Feature flag with this key already exists for the selected client type"
 			},
-			"delete": {
-				"success": "Feature flag deleted successfully",
-				"error": "Failed to delete feature flag",
-				"notFound": "Feature flag not found"
-			}
+		"delete": {
+    "success": "Feature flag deleted successfully",
+    "error": "Failed to delete feature flag",
+    "notFound": "Feature flag not found"
+},
+"edit": {
+    "success": "Feature flag updated successfully",
+    "error": "Failed to update feature flag",
+    "notFound": "Feature flag not found"
+}
 		}
 	},
 	"tooltip": {
