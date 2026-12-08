@@ -6,7 +6,7 @@ import { route, SelectedAdminEntities, useAppSelector } from '@/shared/libs';
 import { TableCellLink } from '@/shared/ui/TableCellLink';
 import { type TableColumn, type TableRowId, TableV2 } from '@/shared/ui/TableV2';
 
-import { getIsAdmin, getProfileId } from '@/entities/profile';
+import { getIsAdmin, getUserId } from '@/entities/profile';
 
 import { useDeleteTopicMutation } from '@/features/topic/deleteTopic';
 
@@ -61,15 +61,15 @@ export const TopicsTable = ({ topics, selectedTopics, onSelectTopics }: TopicsTa
 	];
 
 	const isAdmin = useAppSelector(getIsAdmin);
-	const profileId = useAppSelector(getProfileId);
+	const userId = useAppSelector(getUserId);
 
 	const isRowSelectionDisabled = useCallback(
 		(row: TopicsTableItem) => {
 			if (isAdmin) return false;
-			if (!profileId || !row.author?.id) return true;
-			return profileId !== String(row.author.id);
+			if (!userId || !row.author?.id) return true;
+			return userId !== String(row.author.id);
 		},
-		[isAdmin, profileId],
+		[isAdmin, userId],
 	);
 
 	const selectedRowIds = selectedTopics?.map((topic) => topic.id);
