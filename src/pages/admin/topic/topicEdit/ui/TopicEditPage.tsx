@@ -10,6 +10,8 @@ import { TopicEditForm } from '@/features/topic/editTopic';
 import { EditAccessGuard } from '@/widgets/EditAccessGuard';
 import { PageWrapper, PageWrapperStubs } from '@/widgets/PageWrapper';
 
+import { TopicEditPageSkeleton } from './TopicEditPage.skeleton';
+
 const TopicEditPage = () => {
 	const { t } = useTranslation(i18Namespace.topic);
 	const { topicId } = useParams<{ topicId: string }>();
@@ -37,6 +39,7 @@ const TopicEditPage = () => {
 	return (
 		<PageWrapper
 			isLoading={isLoading}
+			skeleton={<TopicEditPageSkeleton />}
 			hasError={isError}
 			hasData={!!topic}
 			roles={['admin', 'author']}
