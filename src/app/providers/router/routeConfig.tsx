@@ -35,6 +35,7 @@ import { CollectionPage as AdminCollectionPage } from '@/pages/admin/collection/
 import { CollectionEditPage } from '@/pages/admin/collection/collectionEdit';
 import { CollectionsPage as AdminCollectionsPage } from '@/pages/admin/collection/collections';
 import { CompaniesPage } from '@/pages/admin/company/companies';
+import { CompanyCreatePage } from '@/pages/admin/company/companyCreate';
 import { FeatureFlagCreatePage } from '@/pages/admin/featureFlag/featureFlagCreate';
 import { FeatureFlagsPage } from '@/pages/admin/featureFlag/featureFlags';
 import { MainPage as AdminMainPage } from '@/pages/admin/main';
@@ -455,6 +456,10 @@ export const router = createBrowserRouter([
 					{
 						index: true,
 						element: <CompaniesPage />,
+					},
+					{
+						path: ROUTES.admin.companies.create.route,
+						element: <CompanyCreatePage />,
 					},
 				],
 			},

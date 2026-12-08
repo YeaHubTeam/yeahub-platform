@@ -546,6 +546,37 @@
 				}
 			}
 		},
+		"companies": {
+			"create": {
+				"success": "Company created successfully",
+				"failed": "Failed to create company",
+				"auth": {
+					"unauthorized": "Authentication failed",
+					"user": {
+						"verified": "Route is available for verified users only"
+					},
+					"roles": {
+						"admin.or.author.required": "Admin or author required"
+					}
+				},
+				"user": {
+					"not_found": "User not found"
+				},
+				"conflict": "A company with the same name already exists",
+				"image": {
+					"invalid_format": "Image must be PNG, JPEG, WEBP or GIF",
+					"too_large": "Image is too large. Maximum size is 750 KB"
+				},
+				"tinify": {
+					"compress": {
+						"failed": "Failed to compress image with TinyPNG"
+					},
+					"resize": {
+						"failed": "Failed to resize image"
+					}
+				}
+			}
+		},
 		"specializations": {
 			"create": {
 				"success": "Specialization successfully created",
