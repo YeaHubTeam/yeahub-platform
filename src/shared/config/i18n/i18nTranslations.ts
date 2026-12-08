@@ -362,6 +362,13 @@ export enum Translation {
 	TOAST_TOPIC_DELETE_AUTH_ROLES_AUTHOR_CAN_CHANGE_ONLY_OWN = 'toast.topics.delete.auth.roles.author_can_change_only_own',
 	TOAST_TOPIC_DELETE_QUESTION_CONSTRAINT_FOREIGN_KEY_VIOLATION = 'toast.topics.delete.question.constraint.foreign_key_violation',
 	TOAST_TOPIC_DELETE_TOPIC_CONSTRAINT_FOREIGN_KEY_VIOLATION = 'toast.topics.delete.topic.constraint.foreign_key_violation',
+	TOAST_TOPIC_EDIT_SUCCESS = 'toast.topics.edit.success',
+	TOAST_TOPIC_EDIT_FAILED = 'toast.topics.edit.failed',
+	TOAST_TOPIC_EDIT_NOT_FOUND = 'toast.topics.edit.not_found',
+	TOAST_TOPIC_EDIT_TITLE_CONFLICT = 'toast.topics.edit.topic.title.conflict',
+	TOAST_TOPIC_EDIT_AUTH_UNAUTHORIZED = 'toast.topics.edit.auth.unauthorized',
+	TOAST_TOPIC_EDIT_AUTH_USER_VERIFIED = 'toast.topics.edit.auth.user.verified',
+	TOAST_TOPIC_EDIT_AUTH_ROLES_AUTHOR_CAN_CHANGE_ONLY_OWN = 'toast.topics.edit.auth.roles.author_can_change_only_own',
 
 	/* Live Coding */
 	TASKS_TITLE = 'tasks.title',
@@ -559,6 +566,10 @@ export enum Topics {
 	STUB_EMPTY_TOPICS_SUBMIT = 'stub.empty.topics.submit',
 	STUB_EMPTY_TOPIC_TITLE = 'stub.empty.topic.title',
 	STUB_EMPTY_TOPIC_SUBTITLE = 'stub.empty.topic.subtitle',
+	STUB_EDIT_ACCESS_TITLE = 'stub.edit.access.title',
+	STUB_EDIT_ACCESS_SUBTITLE = 'stub.edit.access.subtitle',
+	STUB_EDIT_ACCESS_SUBMIT = 'stub.edit.access.submit',
+	EDIT_PAGE_TITLE = 'edit.page.title',
 }
 
 export enum InterviewQuiz {
