@@ -2,6 +2,27 @@
 	"title": {
 		"short": "Вопрос"
 	},
+	"description": {
+		"title": "Описание"
+	},
+	"status": {
+		"title": "Статус",
+		"public": "Опубликован",
+		"draft": "Черновик"
+	},
+	"keywords": {
+		"title": "Ключевые слова"
+	},
+	"variants": {
+		"title": "Варианты ответа",
+		"description": "Добавьте от 2 до 6 вариантов и отметьте правильные ответы",
+		"optionTitle": "Вариант ответа {{number}}",
+		"optionDescription": "Добавьте текст ответа",
+		"placeholder": "Введите вариант ответа",
+		"correct": "Правильный ответ",
+		"add": "Добавить вариант ответа",
+		"remove": "Удалить вариант ответа {{number}}"
+	},
 	"specialization": {
 		"title": "Специализация"
 	},

@@ -1,2 +1,9 @@
-export { useGetTestQuestionsListQuery } from './api/testQuestionApi';
-export type { TestQuestion } from './model/types/testQuestion';
+export {
+	useGetTestQuestionsListQuery,
+	useGetTestQuestionFilterKeywordsQuery,
+} from './api/testQuestionApi';
+export type {
+	CreateOrEditTestQuestionFormValues,
+	TestQuestion,
+	TestQuestionStatus,
+} from './model/types/testQuestion';

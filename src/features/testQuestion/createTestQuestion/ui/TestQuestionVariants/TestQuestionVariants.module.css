@@ -1,0 +1,87 @@
+.section {
+	container-type: inline-size;
+
+	--correct-answer-color: #5b5a5a;
+}
+
+.section,
+.answer-input input,
+.section .add-button {
+	font-feature-settings: 'ss01' on;
+}
+
+.row {
+	display: grid;
+	grid-template-columns: minmax(0, 246px) minmax(0, 1fr);
+	column-gap: clamp(24px, 11.2%, 120px);
+}
+
+.option-description {
+	max-width: 230px;
+}
+
+.controls {
+	display: grid;
+	grid-template-columns: minmax(0, 408px) max-content max-content;
+	justify-content: start;
+	align-items: center;
+	gap: 20px;
+}
+
+.controls .answer-input {
+	width: 100%;
+}
+
+.answer-input input {
+	width: 100%;
+	min-width: 0;
+}
+
+.answer-input input::placeholder {
+	opacity: 1;
+	color: var(--color-black-300);
+}
+
+.checkbox {
+	gap: 8px;
+	color: var(--correct-answer-color);
+	line-height: 120%;
+	font-weight: var(--font-weight-400);
+	font-size: var(--font-size-p-xs);
+}
+
+.controls .remove-button {
+	padding: 0;
+	width: 24px;
+	height: 24px;
+}
+
+.controls .remove-button:disabled {
+	background-color: transparent;
+	color: var(--color-red-600);
+}
+
+.section .add-button {
+	padding-inline: 28px;
+	height: 48px;
+	line-height: 110%;
+	font-weight: var(--font-weight-600);
+}
+
+@container (width < 760px) {
+	.row {
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: 8px;
+	}
+}
+
+@container (width < 420px) {
+	.controls {
+		grid-template-columns: minmax(0, 1fr) max-content;
+		gap: 8px;
+	}
+
+	.answer-input {
+		grid-column: 1 / -1;
+	}
+}
