@@ -7,6 +7,7 @@ import { FileLoader } from '@/shared/ui/FileLoader';
 import { Accept, Extension } from '@/shared/ui/FileLoader/types';
 import { Flex } from '@/shared/ui/Flex';
 import { Loader } from '@/shared/ui/Loader';
+import { toast } from '@/shared/ui/Toast';
 
 import { ImageWithWrapper } from '../ImageWithWrapper';
 
@@ -41,7 +42,13 @@ export const ImageLoaderWithoutCropper = ({
 	const uploaderRef = useRef<HTMLDivElement | null>(null);
 
 	const handleUpload = ([file]: File[]) => {
-		if (disabled) return null;
+		if (disabled || !file) return;
+
+		if (maxMBSize !== undefined && file.size > maxMBSize * 1_000_000) {
+			toast.error(t(Translation.VALIDATION_FILE_SIZE));
+			return;
+		}
+
 		const reader = new FileReader();
 		reader.readAsDataURL(file);
 		setIsLoading(true);
