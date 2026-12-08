@@ -4,11 +4,11 @@ import { i18n, Translation } from '@/shared/config';
 
 import { TestQuestionStatus } from '@/entities/testQuestion';
 
-import { CreateTestQuestionBodyRequest } from '../../model/types/testQuestionCreateTypes';
+import { CreateTestQuestionFormValues } from '../../model/types/testQuestionCreateTypes';
 
 const variantKeys = ['a', 'b', 'c', 'd', 'e', 'f'] as const;
 
-export const testQuestionCreateSchema: yup.ObjectSchema<CreateTestQuestionBodyRequest> = yup
+export const testQuestionCreateSchema: yup.ObjectSchema<CreateTestQuestionFormValues> = yup
 	.object()
 	.shape({
 		title: yup

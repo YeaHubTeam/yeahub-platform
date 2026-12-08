@@ -41,6 +41,18 @@ export interface TestQuestion {
 	lastUpdate?: string;
 }
 
+export type CreateOrEditTestQuestionFormValues = Pick<
+	TestQuestion,
+	'id' | 'title' | 'description' | 'status' | 'variants'
+> & {
+	keywords: string[];
+	rate: number;
+	complexity: number;
+	successVariants: string[];
+	specializations: number[];
+	skills: number[];
+};
+
 export interface GetTestQuestionsListParamsRequest {
 	page?: number;
 	limit?: number;
