@@ -17,6 +17,7 @@ import { SkillCreatePageSkeleton } from '@/pages/admin/skill/skillCreate';
 import { SkillsPageSkeleton } from '@/pages/admin/skill/skills';
 import { SpecializationsPageSkeleton } from '@/pages/admin/specialization/specializations';
 import { TaskCreatePageSkeleton } from '@/pages/admin/task/taskCreate';
+import { TopicEditPageSkeleton } from '@/pages/admin/topic/topicEdit';
 import { UserDetailPageSkeleton } from '@/pages/admin/user/userDetail';
 import { UsersTablePageSkeleton } from '@/pages/admin/user/users';
 import { AnalyticsPageSkeleton } from '@/pages/analytics/analytics';
@@ -41,6 +42,7 @@ const SkeletonGenerator = () => {
 		!matchPath(ROUTES.admin.questions.details.page, ROUTES.admin.questions.create.page);
 	const isTaskDetailsPage = matchPath(ROUTES.tasks.detail.page, location.pathname);
 	const isUserDetailPage = matchPath(ROUTES.admin.users.detail.page, location.pathname);
+	const isTopicEditPage = matchPath(ROUTES.admin.topics.edit.page, location.pathname);
 	const isCollectionDetailPage = matchPath(
 		ROUTES.admin.collections.details.page,
 		location.pathname,
@@ -69,6 +71,10 @@ const SkeletonGenerator = () => {
 
 	if (isUserProfilePage) {
 		return <UserProfilePageSkeleton />;
+	}
+
+	if (isTopicEditPage) {
+		return <TopicEditPageSkeleton />;
 	}
 
 	switch (location.pathname) {
