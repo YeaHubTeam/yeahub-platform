@@ -18,6 +18,7 @@ import { vacancyHandlers } from '@/entities/vacancy';
 
 import { collectionDeleteHandlers } from '@/features/collections/deleteCollection';
 import { setActiveProfileHandlers } from '@/features/profile/setActiveProfile';
+import { questionCreateHandlers } from '@/features/question/createQuestion';
 import { questionDeleteHandlers } from '@/features/question/deleteQuestion';
 import { learnQuestionHandlers } from '@/features/quiz/learnQuestion';
 import { resetQuestionHandlers } from '@/features/quiz/resetQuestionStudyProgress';
@@ -35,6 +36,7 @@ export const handlers = [
 	...paymentHandlers,
 	...interviewHandlers,
 	...questionHandlers,
+	...questionCreateHandlers,
 	...collectionHandlers,
 	...collectionDeleteHandlers,
 	...specializationHandlers,
