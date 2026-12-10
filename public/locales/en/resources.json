@@ -60,6 +60,13 @@
 		"my": "My requests"
 	},
 	"stub": {
+		"edit": {
+			"access": {
+				"title": "Editing access denied",
+				"subtitle": "You do not have permission to edit this resource",
+				"submit": "Back to resources"
+			}
+		},
 		"empty": {
 			"resources": {
 				"title": "It seems that there are no resources here yet",

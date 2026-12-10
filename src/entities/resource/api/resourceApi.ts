@@ -2,7 +2,7 @@ import { ApiTags, baseApi, i18n, i18Namespace, Translation } from '@/shared/conf
 import { handleApiError, route } from '@/shared/libs';
 import { toast } from '@/shared/ui/Toast';
 
-import { getDeleteResourceApiErrorMessage } from '@/entities/resource/lib/utils/getDeleteResourceApiErrorMessage';
+import { getEditResourceApiErrorMessage } from '@/entities/resource/lib/utils/getEditResourceApiErrorMessage';
 
 import { resourceApiUrls } from '../model/constants/resource';
 import {
@@ -109,7 +109,7 @@ const resourceApi = baseApi.injectEndpoints({
 						}),
 					);
 				} catch (error) {
-					toast.error(handleApiError(error, getDeleteResourceApiErrorMessage));
+					toast.error(handleApiError(error, getEditResourceApiErrorMessage));
 				}
 			},
 			invalidatesTags: [ApiTags.RESOURCES],

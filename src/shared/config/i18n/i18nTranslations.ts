@@ -307,6 +307,8 @@ export enum Translation {
 	TOAST_RESOURCE_APPROVE_FAILED = 'toast.resources.approve.failed',
 	TOAST_RESOURCES_DELETE_SINGLE_SUCCESS = 'toast.resources.delete.single.success',
 	TOAST_RESOURCES_DELETE_SINGLE_FAILED = 'toast.resources.delete.single.failed',
+	TOAST_RESOURCES_EDIT_SUCCESS = 'toast.resources.edit.success',
+	TOAST_RESOURCES_EDIT_FAILED = 'toast.resources.edit.failed',
 	TOAST_RESOURCE_REQUEST_REJECT_SUCCESS = 'toast.resource.request.reject.success',
 	TOAST_RESOURCE_REQUEST_REJECT_FAILED = 'toast.resource.request.reject.failed',
 	TOAST_RESOURCE_REQUEST_CREATE_UNAUTHORIZED = 'toast.resource.request.create.unauthorized',
@@ -326,6 +328,10 @@ export enum Translation {
 	TOAST_RESOURCE_CREATE_TYPE_NOT_FOUND = 'toast.resources.create.type.not.found',
 	TOAST_RESOURCE_CREATE_TINIFY_COMPRESS_FAILED = 'toast.resources.create.tinify.compress.failed',
 	TOAST_RESOURCE_CREATE_TINIFY_RESIZE_FAILED = 'toast.resources.create.tinify.resize.failed',
+	TOAST_RESOURCES_EDIT_AUTH_UNAUTHORIZED = 'toast.resources.edit.auth.unauthorized',
+	TOAST_RESOURCES_EDIT_AUTH_USER_VERIFIED = 'toast.resources.edit.auth.userVerified',
+	TOAST_RESOURCES_EDIT_AUTH_ROLES_AUTHOR_CAN_CHANGE_ONLY_OWN = 'toast.resources.edit.auth.authorCanChangeOnlyOwn',
+	TOAST_RESOURCES_EDIT_CATALOG_NOT_FOUND = 'toast.resources.edit.catalog.notFound',
 	TOAST_AUTH_TELEGRAM_VERIFICATION_LINK_SUCCESS = 'toast.auth.telegram.verification.link.success',
 	TOAST_AUTH_TELEGRAM_VERIFICATION_LINK_ERROR = 'toast.auth.telegram.verification.link.error.default',
 	TOAST_AUTH_TELEGRAM_UNAUTHORIZED = 'toast.auth.telegram.verification.link.error.unauthorized',
@@ -679,6 +685,9 @@ export enum Resources {
 	AUTHOR_PLACEHOLDER = 'author.placeholder',
 	STUB_ERROR_TITLE = 'error.title',
 	STUB_ERROR_SUBMIT = 'error.submit',
+	STUB_EDIT_ACCESS_TITLE = 'stub.edit.access.title',
+	STUB_EDIT_ACCESS_SUBTITLE = 'stub.edit.access.subtitle',
+	STUB_EDIT_ACCESS_SUBMIT = 'stub.edit.access.submit',
 }
 
 export enum Questions {
