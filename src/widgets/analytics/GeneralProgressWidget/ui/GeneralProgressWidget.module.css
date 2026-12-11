@@ -1,0 +1,48 @@
+.card {
+	padding: 24px;
+    width: 100%;
+    max-width: 645px;
+	border-radius: 16px;
+}
+
+.table-box {
+	overflow: hidden;
+	box-shadow: 0 4px 16px rgb(0 0 0 / 6%);
+	border-radius: 12px;
+    background-color: var(--color-white-900, #fff);
+}
+
+.row {
+	padding: 14px 20px;
+	width: 100%;
+}
+
+.header-row {
+	background-color: var(--color-purple-700, #6a0bff);
+	color: var(--color-white-100, #fff);
+}
+
+.active-row {
+	background-color: var(--color-purple-100, #f4ebff);
+}
+
+.col-name {
+	flex: 1;
+	text-align: left;
+}
+
+.col-stat {
+	width: 105px;
+	text-align: right;
+}
+
+.link {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	text-decoration: none;
+}
+
+.footer {
+	justify-content: flex-end;
+}
