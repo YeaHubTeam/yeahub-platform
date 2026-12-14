@@ -14,6 +14,8 @@ import {
 	GetQuestionsBySpecializationCountResponse,
 	GetQuestionKeywordsResponse,
 	GetQuestionKeywordsParamsRequest,
+	GetGeneralProgressParamsRequest,
+	GetGeneralProgressResponse,
 } from '../model/types/question';
 
 const questionApi = baseApi.injectEndpoints({
@@ -82,6 +84,17 @@ const questionApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.QUESTIONS],
 		}),
+		getGeneralProgress: build.query<GetGeneralProgressResponse, GetGeneralProgressParamsRequest>({
+			query: (params) => ({
+				url: questionApiUrls.getGeneralProgress,
+				params: {
+					page: 1,
+					limit: 5,
+					...params,
+				},
+			}),
+			providesTags: [ApiTags.QUESTION_STATISTICS],
+		}),
 	}),
 });
 
@@ -93,4 +106,5 @@ export const {
 	useGetPublicQuestionByIdQuery,
 	useGetQuestionsSpecializationByIdCountQuery,
 	useGetQuestionsFilterKeywordsQuery,
+	useGetGeneralProgressQuery,
 } = questionApi;

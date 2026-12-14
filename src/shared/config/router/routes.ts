@@ -211,6 +211,10 @@ export const ROUTES = {
 	analytics: {
 		route: 'analytics',
 		page: '/analytics',
+		progressSpecializations: {
+			route: 'progress-specializations',
+			page: '/analytics/progress-specializations',
+		},
 	},
 	interview: {
 		route: 'interview',
