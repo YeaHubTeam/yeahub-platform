@@ -1,5 +1,5 @@
-import { Flex } from '@/shared/ui/Flex';
+import { LearnedSkillsChartSkeleton } from '@/widgets/analytics/LearnedSkillsChart';
 
 export const AnalyticsPageSkeleton = () => {
-	return <Flex />;
+	return <LearnedSkillsChartSkeleton />;
 };

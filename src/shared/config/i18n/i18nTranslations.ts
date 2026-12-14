@@ -1496,3 +1496,8 @@ export enum FeatureFlagsTranslation {
 	FORM_ENABLED_LABEL = 'form.enabled.label',
 	FORM_ENABLED_HINT = 'form.enabled.hint',
 }
+
+export enum Analytics {
+	LEARNED_SKILLS_TITLE = 'learnedSkillsTitle',
+	LEARNED_SKILLS_EMPTY = 'learnedSkillsEmpty',
+}
