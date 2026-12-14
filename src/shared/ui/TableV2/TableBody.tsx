@@ -1,3 +1,5 @@
+import classNames from 'classnames';
+
 import { Checkbox } from '@/shared/ui/Checkbox';
 import { TableActions, type TableAction, type TableActionsEntity } from '@/shared/ui/TableActions';
 
@@ -20,6 +22,7 @@ interface TableBodyProps<T> {
 	actions?: TableAction[];
 	entity?: TableActionsEntity;
 	onDelete?: (id: TableRowId) => void;
+	getRowClassName?: (row: T) => string;
 }
 
 export const TableBody = <T,>({
@@ -38,6 +41,7 @@ export const TableBody = <T,>({
 	entity,
 	actions = [],
 	onDelete,
+	getRowClassName,
 }: TableBodyProps<T>) => {
 	return (
 		<tbody>
@@ -46,7 +50,7 @@ export const TableBody = <T,>({
 				const disabled = isRowDisabled?.(row) ?? false;
 
 				return (
-					<tr key={rowId} className={rowClassName}>
+					<tr key={rowId} className={classNames(rowClassName, getRowClassName?.(row))}>
 						{selectionEnabled && (
 							<td className={selectionCellClassName} onClick={(event) => event.stopPropagation()}>
 								<Checkbox

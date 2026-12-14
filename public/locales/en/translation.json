@@ -830,5 +830,6 @@
 	"editor.redo": "Redo",
 	"editor.bullet.list": "Bullet list",
 	"editor.ordered.list": "Ordered list",
-	"tooltip.premiumonly": "Available to members"
+	"tooltip.premiumonly": "Available to members",
+	"top.users.title": "Top 3 participants"
 }

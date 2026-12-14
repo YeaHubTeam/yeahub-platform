@@ -65,6 +65,7 @@ import { UserDetailPage } from '@/pages/admin/user/userDetail';
 import { UserEditPage } from '@/pages/admin/user/userEdit';
 import { UsersTablePage } from '@/pages/admin/user/users';
 import { AnalyticsPage } from '@/pages/analytics/analytics';
+import { RatingPage } from '@/pages/analytics/rating';
 import { ForgotPasswordPage } from '@/pages/auth/forgotPassword';
 import { LoginPage } from '@/pages/auth/login';
 import { PasswordRecoveryPage } from '@/pages/auth/passwordRecovery';
@@ -552,6 +553,7 @@ export const router = createBrowserRouter([
 						index: true,
 						element: <AnalyticsPage />,
 					},
+					{ path: ROUTES.analytics['user-rating'].route, element: <RatingPage /> },
 				],
 			},
 			{

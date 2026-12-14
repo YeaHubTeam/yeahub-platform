@@ -1,0 +1,38 @@
+.container {
+	width: 112px;
+	min-width: 0;
+}
+
+.avatar-wrapper {
+	width: 100%;
+	height: 110px;
+}
+
+.card {
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.card-content {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 0;
+}
+
+.user-info {
+	width: 100%;
+	min-width: 0;
+}
+
+.name {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.score {
+	opacity: 0.8;
+	white-space: nowrap;
+}
