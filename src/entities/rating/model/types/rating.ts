@@ -24,6 +24,17 @@ export type GetRatingsParamsRequest = {
 	limit?: number;
 };
 
+export type GetPositionProfileResponse = {
+	userId: string;
+	username: string;
+	imageSrc: string;
+	specialization: string;
+	place: number;
+	ratingPoints: number;
+	progress: number;
+	allUsers: number;
+};
+
 export interface Rating {
 	userId: string;
 	place: number;

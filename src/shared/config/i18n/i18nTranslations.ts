@@ -373,6 +373,16 @@ export enum Translation {
 	TOP_USERS_TITLE = 'top.users.title',
 }
 
+export enum Analytics {
+	RATING_TITLE = 'rating.title',
+	RATING_TABLE_PLACE = 'rating.table.place',
+	RATING_TABLE_QUESTIONS_STUDIED = 'rating.table.questions.studied',
+	RATING_TOOLTIP_TOTAL_PARTICIPANTS = 'rating.tooltip.total.participants',
+	RATING_TOOLTIP_AVERAGE_PROGRESS = 'rating.tooltip.average.progress',
+	RATING_STUB_EMPTY_TITLE = 'rating.stub.empty.title',
+	RATING_STUB_EMPTY_SUBTITLE = 'rating.stub.empty.subtitle',
+}
+
 export enum Profile {
 	EDIT_PAGE_TITLE = 'edit.page.title',
 	TABS_PERSONAL = 'tabs.personal',

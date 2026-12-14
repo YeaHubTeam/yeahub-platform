@@ -28,6 +28,7 @@ export const TableV2 = <
 	entity,
 	actions = [],
 	onDelete,
+	getRowClassName,
 }: TableV2Props<T, TSortingColumnId>) => {
 	const resolveRowId = getRowId ?? getDefaultRowId;
 	const hasRowActions = actions.some((action) => {
@@ -119,6 +120,7 @@ export const TableV2 = <
 				entity={entity}
 				actions={actions}
 				onDelete={onDelete}
+				getRowClassName={getRowClassName}
 			/>
 		</table>
 	);

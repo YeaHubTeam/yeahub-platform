@@ -1,0 +1,8 @@
+.extra-row > td {
+	border-top: 12px solid transparent;
+	background-clip: padding-box;
+}
+
+.rating-table .current-user > td {
+	background-color: var(--color-purple-100);
+}

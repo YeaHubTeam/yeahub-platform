@@ -1,6 +1,6 @@
 import { Flex } from '@/shared/ui/Flex';
 
-import { TopUsersDashBoard } from '@/widgets/analytics/TopUsersDashboard/index.ts';
+import { TopUsersDashBoard } from '@/widgets/analytics/TopUsersDashboard/index';
 import { PageWrapper } from '@/widgets/PageWrapper';
 
 export const AnalyticsPage = () => {

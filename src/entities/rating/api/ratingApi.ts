@@ -1,4 +1,5 @@
 import { baseApi } from '@/shared/config';
+import { route } from '@/shared/libs';
 
 import { ratingApiUrls } from '../model/constants/ratingConstants';
 import {
@@ -6,6 +7,7 @@ import {
 	GetRatingsStatsResponse,
 	GetRatingsParamsRequest,
 	GetRatingsResponse,
+	GetPositionProfileResponse,
 } from '../model/types/rating';
 
 const ratingApi = baseApi.injectEndpoints({
@@ -23,7 +25,13 @@ const ratingApi = baseApi.injectEndpoints({
 				params,
 			}),
 		}),
+		getProfilePosition: build.query<GetPositionProfileResponse, string>({
+			query: (profileId) => ({
+				url: route(ratingApiUrls.getProfilePosition, profileId),
+			}),
+		}),
 	}),
 });
 
-export const { useGetRatingsStatsQuery, useGetRatingsQuery } = ratingApi;
+export const { useGetRatingsStatsQuery, useGetRatingsQuery, useGetProfilePositionQuery } =
+	ratingApi;

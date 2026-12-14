@@ -1,1 +1,19 @@
-{}
+{
+	"rating": {
+		"title": "🏆 {{specialization}} Leaderboard",
+		"table": {
+			"place": "Rank",
+			"questions.studied": "Questions studied"
+		},
+		"tooltip": {
+			"total.participants": "Total participants",
+			"average.progress": "Average progress"
+		},
+		"stub": {
+			"empty": {
+				"title": "No rankings yet for this specialization",
+				"subtitle": "The leaderboard will appear once someone starts a practice interview or studies questions"
+			}
+		}
+	}
+}
