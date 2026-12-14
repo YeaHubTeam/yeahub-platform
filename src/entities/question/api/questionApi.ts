@@ -14,6 +14,8 @@ import {
 	GetQuestionsBySpecializationCountResponse,
 	GetQuestionKeywordsResponse,
 	GetQuestionKeywordsParamsRequest,
+	GetLearnedQuestionsBySkillStatsParamsRequest,
+	GetLearnedQuestionsBySkillStatsResponse,
 } from '../model/types/question';
 
 const questionApi = baseApi.injectEndpoints({
@@ -82,6 +84,16 @@ const questionApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.QUESTIONS],
 		}),
+		getLearnedQuestionsBySkillStats: build.query<
+			GetLearnedQuestionsBySkillStatsResponse,
+			GetLearnedQuestionsBySkillStatsParamsRequest
+		>({
+			query: (params) => ({
+				url: questionApiUrls.getLearnedQuestionsBySkillStats,
+				params,
+			}),
+			providesTags: [ApiTags.QUESTION_STATISTICS],
+		}),
 	}),
 });
 
@@ -93,4 +105,5 @@ export const {
 	useGetPublicQuestionByIdQuery,
 	useGetQuestionsSpecializationByIdCountQuery,
 	useGetQuestionsFilterKeywordsQuery,
+	useGetLearnedQuestionsBySkillStatsQuery,
 } = questionApi;

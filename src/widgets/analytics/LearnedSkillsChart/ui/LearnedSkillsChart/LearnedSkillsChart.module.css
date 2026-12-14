@@ -1,0 +1,45 @@
+
+.card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 455px;
+}
+
+.chart {
+  height: 300px;
+}
+
+.column {
+  flex: 1;
+  min-width: 0;
+}
+
+.track {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  width: 40px;
+}
+
+.bar {
+  width: 100%;
+  min-height: 2px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, var(--color-purple-700) 0%, var(--color-purple-100) 100%);
+  transition: height 0.5s ease-in-out;
+}
+
+.value {
+  padding: 4px 12px;
+  border-radius: 8px;
+}
+
+.more {
+  margin-top: 12px;
+}
+
+@media (width < 768px) {
+  .track {
+    width: 24px;
+  }
+}
