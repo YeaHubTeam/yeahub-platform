@@ -61,7 +61,7 @@ export const GeneralProgressWidget = ({ className }: GeneralProgressWidgetProps)
 					))}
 				</Flex>
 				<Flex className={styles.footer}>
-					<Link to={`${ROUTES.analytics.page}/general-progress`} className={styles.link}>
+					<Link to={ROUTES.analytics.progressSpecializations.page} className={styles.link}>
 						<Flex align="center" gap="8">
 							<Text variant="body3-accent" color="purple-700">
 								{t(Specializations.PROGRESS_DETAIL)}

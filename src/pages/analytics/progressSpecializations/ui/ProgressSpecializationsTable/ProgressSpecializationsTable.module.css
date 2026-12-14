@@ -1,0 +1,4 @@
+.table-wrapper th:nth-child(n + 3),
+.table-wrapper td:nth-child(n + 3) {
+	text-align: right;
+}

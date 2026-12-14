@@ -43,6 +43,7 @@
 	"progress": {
 		"title": "Overall progress in specialty",
 		"detail": "Detail",
+		"tooltip": "Comparing the average progress of all users by specialization",
 		"table": {
 			"specialization": "specialization",
 			"skills": "Skills",
@@ -63,6 +64,10 @@
 			"title": "No access to edit specialization",
 			"subtitle": "You are not the creator of this specialization, so editing is not available",
 			"submit": "Return to the specializations table"
+		},
+		"empty.progress": {
+			"title": "Looks like there is no question study rating for this specialization yet",
+			"subtitle": "Please wait until one of the users starts taking interviews or studying questions"
 		}
 	}
 }
