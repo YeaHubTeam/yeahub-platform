@@ -40,4 +40,5 @@ export enum ApiTags {
 	RESUME_ATS = 'resume_ats',
 	VACANCIES = 'vacancies',
 	VACANCIES_MARKET = 'vacancies_market',
+	REFERRAL_LINKS = 'referral_links',
 }
