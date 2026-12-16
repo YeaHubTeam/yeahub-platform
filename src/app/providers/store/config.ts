@@ -10,6 +10,7 @@ import { activeSubscriptionSlice } from '@/entities/subscription';
 
 import { collectionsPageReducer } from '@/pages/admin/collection/collections';
 import { questionsTablePageReducer } from '@/pages/admin/question/questions';
+import { referralsPageReducer } from '@/pages/admin/referral/referrals';
 import { skillsPageReducer } from '@/pages/admin/skill/skills';
 import { specializationsPageReducer } from '@/pages/admin/specialization/specializations';
 import { tasksTablePageReducer } from '@/pages/admin/task/tasks';
@@ -29,6 +30,7 @@ export const reducers = {
 	collectionsPage: collectionsPageReducer,
 	tasksTablePage: tasksTablePageReducer,
 	featureFlag: featureFlagReducer,
+	referralsPage: referralsPageReducer,
 };
 
 export const getStore = (initialState?: State) =>
