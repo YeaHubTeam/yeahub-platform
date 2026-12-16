@@ -7,6 +7,7 @@ import { ActiveSubscriptionState } from '@/entities/subscription';
 
 import { CollectionsPageState } from '@/pages/admin/collection/collections';
 import { QuestionsTablePageState } from '@/pages/admin/question/questions';
+import { ReferralsPageState } from '@/pages/admin/referral/referrals';
 import { SkillsPageState } from '@/pages/admin/skill/skills';
 import { SpecializationsPageState } from '@/pages/admin/specialization/specializations';
 import { TasksTablePageState } from '@/pages/admin/task/tasks';
@@ -20,6 +21,7 @@ export interface State {
 	questionsTablePage: QuestionsTablePageState;
 	specializationsPage: SpecializationsPageState;
 	skillsPage: SkillsPageState;
+	referralsPage: ReferralsPageState;
 	profile: ProfileState;
 	collectionsPage: CollectionsPageState;
 	tasksTablePage: TasksTablePageState;

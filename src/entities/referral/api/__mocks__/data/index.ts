@@ -1,0 +1,1 @@
+export { referralsMock } from './referralsMock';
