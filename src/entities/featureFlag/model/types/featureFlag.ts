@@ -40,7 +40,7 @@ export interface GetFeatureFlagsListParamsRequest {
 	limit?: number;
 	search?: string;
 	enabled?: boolean;
-	roleIds?: string;
+	roleIds?: number[];
 	clientType?: ClientType;
 }
 

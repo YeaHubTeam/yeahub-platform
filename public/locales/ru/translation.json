@@ -74,7 +74,8 @@
 			"vacancies": "Вакансии",
 			"analytics": "Аналитика",
 			"topics": "Темы",
-			"referrals": "Реферальная система"
+			"referrals": "Реферальная система",
+			"feature-flags": "Фича флаги"
 		}
 	},
 	"keyword": {
