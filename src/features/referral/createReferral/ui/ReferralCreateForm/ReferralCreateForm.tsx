@@ -6,10 +6,9 @@ import { Card } from '@/shared/ui/Card';
 import { Flex } from '@/shared/ui/Flex';
 import { LeavingPageBlocker } from '@/shared/ui/LeavingPageBlocker';
 
-import { ReferralForm } from '@/entities/referral';
+import { CreateRefLinkFormValues, ReferralForm } from '@/entities/referral';
 
 import { referralCreateSchema } from '../../lib/validation/referralCreateSchema';
-import { CreateRefLinkFormValues } from '../../model/types/referralCreateTypes';
 import { ReferralCreateFormHeader } from '../ReferralCreateFormHeader/ReferralCreateFormHeader';
 
 import styles from './ReferralCreateForm.module.css';

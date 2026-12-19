@@ -2,7 +2,7 @@ import * as yup from 'yup';
 
 import { i18n, Translation } from '@/shared/config';
 
-import { CreateRefLinkFormValues } from '../../model/types/referralCreateTypes';
+import { CreateRefLinkFormValues } from '@/entities/referral';
 
 export const referralCreateSchema: yup.ObjectSchema<CreateRefLinkFormValues> = yup.object().shape({
 	refCode: yup

@@ -7,8 +7,9 @@ import { Button } from '@/shared/ui/Button';
 import { Flex } from '@/shared/ui/Flex';
 import { FormCancelButton } from '@/shared/ui/FormCancelButton';
 
+import { CreateRefLinkFormValues } from '@/entities/referral';
+
 import { useCreateReferralLinksMutation } from '../../api/createReferralApi';
-import { CreateRefLinkFormValues } from '../../model/types/referralCreateTypes';
 
 interface ReferralCreateFormHeaderProps {
 	onSuccess: () => void;
