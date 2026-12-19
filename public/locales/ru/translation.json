@@ -682,6 +682,23 @@
 				"success": "You have successfully connected a trial subscription",
 				"failed": "Failed to connect trial subscription"
 			}
+		},
+		"referrals": {
+			"create": {
+				"success": "Реферальная ссылка успешно создана",
+				"auth": {
+					"unauthorized": "Пользователь не авторизован",
+					"user": {
+						"verifie": "Доступно только для верифицированных пользователей"
+					}
+				},
+				"referral": {
+					"user": {
+						"not_owner": "Пользователь должен быть владельцем ссылки или админом"
+					}
+				},
+				"failed": "Не удалось создать реферальную ссылку"
+			}
 		}
 	},
 	"tooltip": {

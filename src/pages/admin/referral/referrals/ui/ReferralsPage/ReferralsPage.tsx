@@ -9,8 +9,7 @@ import { Flex } from '@/shared/ui/Flex';
 import { getUserId } from '@/entities/profile';
 import { useGetReferralLinksQuery } from '@/entities/referral';
 
-import { useReferralsFilters } from '@/features/referral/filterReferrals';
-import { ReferralsFilters } from '@/features/referral/filterReferrals/ui/ReferralsFilters';
+import { ReferralsFilters, useReferralsFilters } from '@/features/referral/filterReferrals';
 
 import { PageWrapper, PageWrapperStubs } from '@/widgets/PageWrapper';
 import { SearchSection } from '@/widgets/SearchSection';
@@ -110,6 +109,7 @@ const ReferralsPage = () => {
 			{({ content, pagination }) => (
 				<Flex componentType="main" direction="column" gap="24">
 					<SearchSection
+						to="create"
 						searchValue={filters.search}
 						onSearch={onChangeSearch}
 						hasFilters={hasFilters}
