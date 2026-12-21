@@ -1,0 +1,50 @@
+{
+	"my": {
+		"referrals": "My referral links"
+	},
+	"sort": {
+		"by": "Sort by field",
+		"order": "Sort order"
+	},
+	"count": "Count",
+	"sum": "Sum",
+	"date": "Creation date",
+	"promo": {
+		"title": "Promo code",
+		"description": "Add promo code",
+		"placeholder": "Add promo code"
+	},
+	"asc": "Ascending",
+	"desc": "Descending",
+	"owner": {
+		"title": "Owner",
+		"description": "Add owner",
+		"placeholder": "Select owner",
+		"placeholder.create": "Add owner"
+	},
+	"link": {
+		"title": "Link",
+		"description": "Add link",
+		"placeholder": "Add link"
+	},
+	"stub": {
+		"empty": {
+			"title": "Looks like there are no referral links yet",
+			"subtitle": "Wait for someone to create a referral link or create one yourself",
+			"submit": "Add"
+		},
+		"filter": {
+			"title": "Unfortunately, no referral links were found for your request",
+			"subtitle": "Try changing the request parameters or reset all filters",
+			"submit": "Reset filter"
+		},
+		"error": {
+			"title": "Failed to load data",
+			"subtitle": "Try again, maybe this will solve the problem",
+			"submit": "Retry"
+		}
+	},
+	"edit.page.title": "Edit referral link",
+	"create.page.title": "Create referral link",
+	"is.my": "I am the owner"
+}

@@ -9,6 +9,7 @@ import { Flex } from '@/shared/ui/Flex';
 import { getUserId } from '@/entities/profile';
 import { useGetReferralLinksQuery } from '@/entities/referral';
 
+import { DeleteReferralsButton } from '@/features/referral/deleteReferrals';
 import { ReferralsFilters, useReferralsFilters } from '@/features/referral/filterReferrals';
 
 import { PageWrapper, PageWrapperStubs } from '@/widgets/PageWrapper';
@@ -57,6 +58,10 @@ const ReferralsPage = () => {
 
 	const onSelectedRefs = (ids: SelectedAdminEntities<string>) => {
 		dispatch(referralsPageAction.setSelectedRefs(ids));
+	};
+
+	const clearSelectedRefs = () => {
+		dispatch(referralsPageAction.setSelectedRefs([]));
 	};
 
 	const referralLinks = allReferrals?.data ?? [];
@@ -115,6 +120,10 @@ const ReferralsPage = () => {
 						hasFilters={hasFilters}
 						onResetFilters={onResetFilters}
 						showResetFilterButton={hasFilters}
+						showRemoveButton={selectedRefs.length > 0}
+						renderRemoveButton={() => (
+							<DeleteReferralsButton refsToRemove={selectedRefs} onSuccess={clearSelectedRefs} />
+						)}
 						renderFilter={() => (
 							<ReferralsFilters
 								filters={filters}

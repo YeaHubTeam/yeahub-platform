@@ -324,6 +324,10 @@ export enum Translation {
 	TOAST_REFERRAL_CREATE_AUTH_USER_VERIFIE = 'toast.referrals.create.auth.user.verifie',
 	TOAST_REFERRAL_CREATE_USER_NOT_OWNER = 'toast.referrals.create.referral.user.not_owner',
 	TOAST_REFERRAL_CREATE_FAILED = 'toast.referrals.create.failed',
+	TOAST_REFERRALS_DELETE_SINGLE_SUCCESS = 'toast.referrals.delete.single.success',
+	TOAST_REFERRALS_DELETE_SINGLE_FAILED = 'toast.referrals.delete.single.failed',
+	TOAST_REFERRALS_DELETE_MULTIPLE_SUCCESS = 'toast.referrals.delete.multiple.success',
+	TOAST_REFERRALS_DELETE_MULTIPLE_FAILED = 'toast.referrals.delete.multiple.failed',
 
 	/* Live Coding */
 	TASKS_TITLE = 'tasks.title',
