@@ -1,5 +1,15 @@
+import { ReferralCreateForm } from '@/features/referral/createReferral';
+
+import { PageWrapper } from '@/widgets/PageWrapper';
+
 const ReferralCreatePage = () => {
-	return <div>Страница создания новой рефералки</div>;
+	const content = <ReferralCreateForm />;
+
+	return (
+		<PageWrapper hasData roles={['admin']} stubs={{}} content={content}>
+			{({ content }) => content}
+		</PageWrapper>
+	);
 };
 
 export default ReferralCreatePage;

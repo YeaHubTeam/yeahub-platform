@@ -9,8 +9,8 @@ import { Flex } from '@/shared/ui/Flex';
 import { getUserId } from '@/entities/profile';
 import { useGetReferralLinksQuery } from '@/entities/referral';
 
-import { useReferralsFilters } from '@/features/referral/filterReferrals';
-import { ReferralsFilters } from '@/features/referral/filterReferrals/ui/ReferralsFilters';
+import { DeleteReferralsButton } from '@/features/referral/deleteReferrals';
+import { ReferralsFilters, useReferralsFilters } from '@/features/referral/filterReferrals';
 
 import { PageWrapper, PageWrapperStubs } from '@/widgets/PageWrapper';
 import { SearchSection } from '@/widgets/SearchSection';
@@ -58,6 +58,10 @@ const ReferralsPage = () => {
 
 	const onSelectedRefs = (ids: SelectedAdminEntities<string>) => {
 		dispatch(referralsPageAction.setSelectedRefs(ids));
+	};
+
+	const clearSelectedRefs = () => {
+		dispatch(referralsPageAction.setSelectedRefs([]));
 	};
 
 	const referralLinks = allReferrals?.data ?? [];
@@ -110,11 +114,16 @@ const ReferralsPage = () => {
 			{({ content, pagination }) => (
 				<Flex componentType="main" direction="column" gap="24">
 					<SearchSection
+						to="create"
 						searchValue={filters.search}
 						onSearch={onChangeSearch}
 						hasFilters={hasFilters}
 						onResetFilters={onResetFilters}
 						showResetFilterButton={hasFilters}
+						showRemoveButton={selectedRefs.length > 0}
+						renderRemoveButton={() => (
+							<DeleteReferralsButton refsToRemove={selectedRefs} onSuccess={clearSelectedRefs} />
+						)}
 						renderFilter={() => (
 							<ReferralsFilters
 								filters={filters}

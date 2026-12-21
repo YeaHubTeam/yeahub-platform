@@ -690,6 +690,33 @@
 				"success": "You have successfully connected a trial subscription",
 				"failed": "Failed to connect trial subscription"
 			}
+		},
+		"referrals": {
+			"create": {
+				"success": "Referral link successfully created",
+				"auth": {
+					"unauthorized": "User is not authorized",
+					"user": {
+						"verifie": "Available only for verified users"
+					}
+				},
+				"referral": {
+					"user": {
+						"not_owner": "User must be the owner of the link or an admin"
+					}
+				},
+				"failed": "Failed to create referral link"
+			},
+			"delete": {
+				"single": {
+					"success": "Referral link successfully deleted",
+					"failed": "Failed to delete referral link"
+				},
+				"multiple": {
+					"success": "Successfully deleted referral links:",
+					"failed": "Failed to delete referral link:"
+				}
+			}
 		}
 	},
 	"tooltip": {

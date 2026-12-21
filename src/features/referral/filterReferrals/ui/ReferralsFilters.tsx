@@ -35,7 +35,7 @@ export const ReferralsFilters = ({
 		{ id: 'linkedCount', title: t(Referral.COUNT), active: sortBy === 'linkedCount' },
 		{ id: 'amountSum', title: t(Referral.SUM), active: sortBy === 'amountSum' },
 		{ id: 'createdAt', title: t(Referral.DATE), active: sortBy === 'createdAt' },
-		{ id: 'refCode', title: t(Referral.PROMO), active: sortBy === 'refCode' },
+		{ id: 'refCode', title: t(Referral.PROMO_TITLE), active: sortBy === 'refCode' },
 	];
 
 	const sortOrderItems: BaseFilterItem<RefFilterParams['sortOrder']>[] = [
