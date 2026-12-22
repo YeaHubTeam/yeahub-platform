@@ -31,5 +31,32 @@
 			"true": "On",
 			"false": "Off"
 		}
+	},
+	"edit.page.title": "Editing feature flag",
+	"create.page.title": "Creating feature flag",
+	"flag": {
+		"subtitle": "Add a flag",
+		"title": "Flag"
+	},
+	"description": {
+		"subtitle": "Add a description",
+		"title": "Description"
+	},
+	"roles": {
+		"subtitle": "Choose role tags",
+		"title": "Choose a user role",
+		"choose": "Select a role from the list",
+		"selected": "Selected role tags"
+	},
+	"select.empty": "There are no options",
+	"client": {
+		"subtitle": "Choose an app type the flag was created for",
+		"title": "Client type",
+		"choose": "Select an app type from the list",
+		"selected": "Selected app type"
+	},
+	"activity": {
+		"subtitle": "Choose whether the feature flag is enabled or not",
+		"title": "Activity"
 	}
 }

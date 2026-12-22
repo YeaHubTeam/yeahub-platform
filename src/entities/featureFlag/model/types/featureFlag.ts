@@ -48,5 +48,5 @@ export type CreateOrEditFeatureFlagFormValues = Omit<
 	FeatureFlagApiItem,
 	'roles' | 'createdAt' | 'updatedAt'
 > & {
-	roleIds: number[];
+	roleIds?: number[];
 };

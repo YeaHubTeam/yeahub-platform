@@ -319,6 +319,8 @@ export enum Translation {
 	TOAST_COLLECTIONS_CREATE_TINIFY_RESIZE_FAILED = 'toast.collections.create.tinify.resize.failed',
 	TOAST_COLLECTIONS_CREATE_COLLECTION_USER_DELETED = 'toast.collections.create.collection.user.deleted',
 	TOAST_COLLECTIONS_CREATE_COLLECTION_CREATE_CONFLICT = 'toast.collections.create.collection.create.conflict',
+	TOAST_FEATURE_FLAGS_CREATE_SUCCESS = 'toast.feature-flags.create.success',
+	TOAST_FEATURE_FLAGS_CREATE_FAILED = 'toast.feature-flags.create.failed',
 
 	/* Live Coding */
 	TASKS_TITLE = 'tasks.title',
@@ -1342,6 +1344,23 @@ export enum FeatureFlags {
 	STUB_EMPTY_FLAGS_ADMIN_SUBMIT = 'stub.empty.flags.admin.submit',
 	FILTER_ENABLED_TRUE = 'filter.enabled.true',
 	FILTER_ENABLED_FALSE = 'filter.enabled.false',
+	EDIT_PAGE_TITLE = 'edit.page.title',
+	CREATE_PAGE_TITLE = 'create.page.title',
+	FLAG_SUBTITLE = 'flag.subtitle',
+	FLAG_TITLE = 'flag.title',
+	DESCRIPTION_SUBTITLE = 'description.subtitle',
+	DESCRIPTION_TITLE = 'description.title',
+	ROLES_SUBTITLE = 'roles.subtitle',
+	ROLES_TITLE = 'roles.title',
+	ROLES_CHOOSE = 'roles.choose',
+	ROLES_SELECTED = 'roles.selected',
+	SELECT_EMPTY = 'select.empty',
+	CLIENT_SUBTITLE = 'client.subtitle',
+	CLIENT_TITLE = 'client.title',
+	CLIENT_CHOOSE = 'client.choose',
+	CLIENT_SELECTED = 'client.selected',
+	ACTIVITY_SUBTITLE = 'activity.subtitle',
+	ACTIVITY_TITLE = 'activity.title',
 }
 
 export enum Vacancies {

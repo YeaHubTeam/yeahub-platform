@@ -119,6 +119,7 @@ const FeatureFlagsTablePage = () => {
 								onChangeEnabled={onChangeEnabled}
 							/>
 						)}
+						to="create"
 					/>
 					<Card className={styles.content}>
 						<>

@@ -276,6 +276,12 @@
 				}
 			}
 		},
+		"feature-flags": {
+			"create": {
+				"success": "Feature flag created successfully",
+				"failed": "Feature flag could not be created"
+			}
+		},
 		"questions": {
 			"learned": {
 				"success": "The question has been fully studied",
