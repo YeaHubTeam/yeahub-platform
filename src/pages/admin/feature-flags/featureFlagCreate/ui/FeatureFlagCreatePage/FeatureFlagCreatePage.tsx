@@ -1,3 +1,15 @@
-export const FeatureFlagCreatePage = () => {
-	return <>Страница создания</>;
+import { FeatureFlagCreateForm } from '@/features/featureFlag/createFlag';
+
+import { PageWrapper } from '@/widgets/PageWrapper';
+
+const FeatureFlagCreatePage = () => {
+	const content = <FeatureFlagCreateForm />;
+
+	return (
+		<PageWrapper hasData stubs={{}} roles={['admin']} content={content}>
+			{({ content }) => content}
+		</PageWrapper>
+	);
 };
+
+export default FeatureFlagCreatePage;
