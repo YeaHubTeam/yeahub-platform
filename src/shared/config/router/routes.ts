@@ -106,8 +106,12 @@ export const ROUTES = {
 				page: '/admin/ref-links/create',
 			},
 			details: {
-				route: ':ref-linkId',
+				route: ':refId',
 				page: '/admin/ref-links/:refId',
+			},
+			edit: {
+				route: ':refId/edit',
+				page: 'admin/ref-links/:refId/edit',
 			},
 		},
 	},

@@ -1,7 +1,13 @@
 import { ApiTags, baseApi } from '@/shared/config';
+import { route } from '@/shared/libs';
 
 import { referralApiUrls } from '../model/constants/referralConstants';
-import { GetRefLinksParamsRequest, GetRefLinksResponse } from '../model/types/referral';
+import {
+	GetRefLinkByIdResponse,
+	GetRefLinkIdParamsRequest,
+	GetRefLinksParamsRequest,
+	GetRefLinksResponse,
+} from '../model/types/referral';
 
 const referralApi = baseApi.injectEndpoints({
 	endpoints: (build) => ({
@@ -12,7 +18,13 @@ const referralApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.REFERRAL_LINKS],
 		}),
+		getRefferalLinkById: build.query<GetRefLinkByIdResponse, GetRefLinkIdParamsRequest>({
+			query: ({ id }) => ({
+				url: route(referralApiUrls.getReferralLinkById, id),
+			}),
+			providesTags: [ApiTags.REFERRAL_DETAIL],
+		}),
 	}),
 });
 
-export const { useGetReferralLinksQuery } = referralApi;
+export const { useGetReferralLinksQuery, useGetRefferalLinkByIdQuery } = referralApi;

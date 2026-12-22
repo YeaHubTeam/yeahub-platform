@@ -28,3 +28,9 @@ export type CreateOrEditRefLinkFormValues = Pick<RefLink, 'id' | 'refCode' | 'ur
 export type CreateRefLinkFormValues = Omit<CreateOrEditRefLinkFormValues, 'id'> & {
 	isMy?: boolean;
 };
+
+export type GetRefLinkIdParamsRequest = {
+	id: string;
+};
+
+export type GetRefLinkByIdResponse = RefLink;
