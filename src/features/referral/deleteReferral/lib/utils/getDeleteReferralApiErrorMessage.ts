@@ -1,6 +1,6 @@
 import { i18n, Translation } from '@/shared/config';
 
-import { DeleteReferralError } from '../../../deleteReferrals/model/types/DeleteReferralErrorTypes';
+import { DeleteReferralError } from '../../model/types/DeleteReferralErrorTypes';
 
 export const getDeleteReferralApiErrorMessage = (error: ApiErrorData<DeleteReferralError>) => {
 	switch (error.message) {
