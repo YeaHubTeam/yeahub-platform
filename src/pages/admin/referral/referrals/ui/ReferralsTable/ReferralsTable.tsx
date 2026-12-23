@@ -1,9 +1,13 @@
 import { useCallback, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 
+import { i18Namespace, Referral } from '@/shared/config';
 import { formatDate, SelectedAdminEntities } from '@/shared/libs';
 import { type TableRowId, TableV2, type TableColumn } from '@/shared/ui/TableV2';
 
 import { RefLink } from '@/entities/referral';
+
+import { useDeleteReferralMutation } from '@/features/referral/deleteReferral';
 
 interface ReferralTableRow {
 	id: string;
@@ -26,6 +30,9 @@ export const ReferralsTable = ({
 	selectedRefs,
 	onSelectedRefs,
 }: ReferralsTableProps) => {
+	const { t } = useTranslation([i18Namespace.referral]);
+	const [deleteRefLink] = useDeleteReferralMutation();
+
 	const tableData: ReferralTableRow[] =
 		referrals?.map((ref) => ({
 			id: ref.id,
@@ -40,32 +47,32 @@ export const ReferralsTable = ({
 	const colums: Array<TableColumn<ReferralTableRow>> = [
 		{
 			id: 'refCode',
-			header: 'Промокод',
+			header: t(Referral.PROMO_TITLE),
 			width: '15%',
 		},
 		{
 			id: 'url',
-			header: 'Ссылка',
+			header: t(Referral.LINK_TITLE),
 			width: 'auto',
 		},
 		{
 			id: 'ownerUsername',
-			header: 'Владелец',
+			header: t(Referral.OWNER_TITLE),
 			width: '15%',
 		},
 		{
 			id: 'linkedCount',
-			header: 'Количество',
+			header: t(Referral.COUNT),
 			width: '10%',
 		},
 		{
 			id: 'amountSum',
-			header: 'Сумма',
+			header: t(Referral.SUM),
 			width: '10%',
 		},
 		{
 			id: 'createdAt',
-			header: 'Дата создания',
+			header: t(Referral.DATE),
 			width: '15%',
 		},
 	];
@@ -100,7 +107,9 @@ export const ReferralsTable = ({
 			columns={colums}
 			selectedRowIds={selectedRowIds}
 			onSelectedRowIdsChange={onSelectedRowIdsChange}
-			actions={['copy']}
+			actions={['detail', 'edit', 'delete', 'copy']}
+			entity="referrals"
+			onDelete={(id) => deleteRefLink(String(id))}
 		/>
 	);
 };

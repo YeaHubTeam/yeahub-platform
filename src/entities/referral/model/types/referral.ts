@@ -22,3 +22,15 @@ export type GetRefLinksParamsRequest = {
 };
 
 export type GetRefLinksResponse = Response<RefLink[]>;
+
+export type CreateOrEditRefLinkFormValues = Pick<RefLink, 'id' | 'refCode' | 'url' | 'ownerId'>;
+
+export type CreateRefLinkFormValues = Omit<CreateOrEditRefLinkFormValues, 'id'> & {
+	isMy?: boolean;
+};
+
+export type GetRefLinkIdParamsRequest = {
+	id: string;
+};
+
+export type GetRefLinkByIdResponse = RefLink;

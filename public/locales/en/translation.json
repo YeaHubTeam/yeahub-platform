@@ -690,6 +690,62 @@
 				"success": "You have successfully connected a trial subscription",
 				"failed": "Failed to connect trial subscription"
 			}
+		},
+		"referrals": {
+			"create": {
+				"success": "Referral link successfully created",
+				"auth": {
+					"unauthorized": "User is not authorized",
+					"user": {
+						"verifie": "Available only for verified users"
+					}
+				},
+				"referral": {
+					"user": {
+						"not_owner": "User must be the owner of the link or an admin"
+					}
+				},
+				"failed": "Failed to create referral link"
+			},
+			"delete": {
+				"single": {
+					"success": "Referral link successfully deleted",
+					"failed": "Failed to delete referral link",
+					"auth": {
+						"unauthorized": "Authentication failed",
+						"user": {
+							"verified": "Route is available for verified users!"
+						},
+						"roles": {
+							"admin": "Admin required"
+						}
+					},
+					"not.found": "Referral link not found"
+				},
+				"multiple": {
+					"success": "Successfully deleted referral links:",
+					"failed": "Failed to delete referral link:"
+				}
+			},
+			"edit": {
+				"success": "Referral link successfully changed",
+				"failed": "Referral link could not be changed",
+				"auth": {
+					"unauthorized": "Authentication failed",
+					"user": {
+						"verified": "Route is available for verified users!"
+					}
+				},
+				"referral": {
+					"user": {
+						"not_owner": "User must be an owner of link or admin!"
+					},
+					"link": {
+						"not_find": "Referral link not found",
+						"already_exists": "Referral link with this code already exists"
+					}
+				}
+			}
 		}
 	},
 	"tooltip": {

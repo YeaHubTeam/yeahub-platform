@@ -38,6 +38,8 @@ import { QuestionPage as AdminQuestionPage } from '@/pages/admin/question/questi
 import { QuestionEditPage } from '@/pages/admin/question/questionEdit';
 import { QuestionsTablePage } from '@/pages/admin/question/questions';
 import { ReferralCreatePage } from '@/pages/admin/referral/referralCreate';
+import { ReferralDetailPage } from '@/pages/admin/referral/referralDetail';
+import { ReferralEditPage } from '@/pages/admin/referral/referralEdit';
 import { ReferralsPage } from '@/pages/admin/referral/referrals';
 import { SkillCreatePage } from '@/pages/admin/skill/skillCreate';
 import { SkillDetailPage } from '@/pages/admin/skill/skillDetail';
@@ -416,6 +418,14 @@ export const router = createBrowserRouter([
 					{
 						path: ROUTES.admin.referrals.create.route,
 						element: <ReferralCreatePage />,
+					},
+					{
+						path: ROUTES.admin.referrals.details.route,
+						element: <ReferralDetailPage />,
+					},
+					{
+						path: ROUTES.admin.referrals.edit.route,
+						element: <ReferralEditPage />,
 					},
 				],
 			},
