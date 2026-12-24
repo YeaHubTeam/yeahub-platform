@@ -139,3 +139,33 @@ export interface GetQuestionKeywordsParamsRequest {
 	limit?: number;
 	title?: string;
 }
+
+export interface ProgressByCategoriesData {
+	category: string;
+	value: number;
+}
+export interface GetLearnedQuestionsBySkillStatRequest {
+	page?: number;
+	limit?: number;
+	specializationId?: number;
+	skillId?: number;
+}
+
+export type GetLearnedQuestionsBySkillStatResponse = Response<
+	GetLearnedQuestionsBySkillStatItemFull[]
+>;
+
+interface SpecializationForStat extends Specialization {
+	ownerId: string;
+	archivedAt: string;
+	skillIds: number[];
+}
+interface GetLearnedQuestionsBySkillStatItemFull {
+	id: number;
+	skill: Omit<Skill, 'specializations' | 'createdBy'>;
+	specialization: SpecializationForStat;
+	total: number;
+	learnedPercentage: number;
+	calculatedAt: string;
+	rowNumber: number;
+}
