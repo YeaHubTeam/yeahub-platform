@@ -1,0 +1,10 @@
+.skill-stat {
+	flex-basis: calc(40%);
+	align-self: flex-start;
+}
+
+@media (width < 1024px) {
+	.container {
+		flex-direction: column;
+	}
+}
