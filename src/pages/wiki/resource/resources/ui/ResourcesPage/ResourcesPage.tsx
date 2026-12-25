@@ -10,6 +10,7 @@ import { Flex } from '@/shared/ui/Flex';
 import { Icon } from '@/shared/ui/Icon';
 import { Text } from '@/shared/ui/Text';
 
+import { getSpecializationId } from '@/entities/profile';
 import { getIsVerified } from '@/entities/profile';
 import {
 	useGetMyRequestsResourcesReviewCountQuery,
@@ -28,6 +29,7 @@ const ResourcesPage = () => {
 	const { isMobile, isTablet } = useScreenSize();
 	const navigate = useNavigate();
 	const isEmailVerified = useAppSelector(getIsVerified);
+	const specializationProfile = useAppSelector(getSpecializationId);
 
 	const {
 		onChangeTitle,
@@ -37,7 +39,7 @@ const ResourcesPage = () => {
 		onChangePage,
 		onResetFilters,
 		hasFilters,
-	} = useResourcesFilters({ page: 1 });
+	} = useResourcesFilters({ page: 1, specialization: specializationProfile || undefined });
 
 	const {
 		data: resourcesResponse,
@@ -49,9 +51,9 @@ const ResourcesPage = () => {
 		name: filters.title,
 		skills: filters.skills,
 		types: filters.types,
+		specializations: specializationProfile ? [specializationProfile] : undefined,
 	});
 	const { data: myResourceRequestsReviewCount = 0 } = useGetMyRequestsResourcesReviewCountQuery({});
-
 	const resources = resourcesResponse?.data ?? [];
 	const hasResources = resources.length > 0;
 
@@ -60,7 +62,7 @@ const ResourcesPage = () => {
 	const handleNavigateToMyResources = () => {
 		navigate(ROUTES.wiki.resources.my.page);
 	};
-
+	console.log(resourcesResponse);
 	const renderFilters = () => (
 		<ResourcesFilters
 			filters={{
