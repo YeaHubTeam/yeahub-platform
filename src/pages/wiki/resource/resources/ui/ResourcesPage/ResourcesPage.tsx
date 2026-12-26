@@ -62,7 +62,6 @@ const ResourcesPage = () => {
 	const handleNavigateToMyResources = () => {
 		navigate(ROUTES.wiki.resources.my.page);
 	};
-	console.log(resourcesResponse);
 	const renderFilters = () => (
 		<ResourcesFilters
 			filters={{
