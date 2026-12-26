@@ -1,4 +1,3 @@
-/* eslint-disable prettier/prettier */
 import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useSelector } from 'react-redux';
@@ -41,7 +40,6 @@ const CollectionsPage = () => {
 	const {
 		filters,
 		hasFilters,
-		onResetFilters,
 		onChangeTitle,
 		onChangePage,
 		onChangeIsFree,
@@ -54,7 +52,6 @@ const CollectionsPage = () => {
 
 	const onResetAll = () => {
 		dispatch(collectionsPageActions.resetFilters());
-		onResetFilters();
 	};
 
 	const {
