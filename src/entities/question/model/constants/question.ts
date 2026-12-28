@@ -8,6 +8,7 @@ export const questionApiUrls = {
 	getPublicQuestionsList: 'questions/public-questions',
 	getPublicQuestionById: 'questions/public-questions/:questionId',
 	getStatisticsQuestionsSpecializationById: 'questions/questions-count/:specializationId',
+	getGeneralProgress: 'questions-stats/general-progress',
 };
 
 export const GENERATED_QUESTIONS_LS_KEY = 'YH:generated.questions.result';
