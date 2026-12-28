@@ -98,6 +98,14 @@ export const ROUTES = {
 				page: '/admin/tasks/:taskId',
 			},
 		},
+		referrals: {
+			route: 'ref-links',
+			page: '/admin/ref-links',
+			create: {
+				route: 'create',
+				page: '/admin/ref-links/create',
+			},
+		},
 	},
 	auth: {
 		route: 'auth',

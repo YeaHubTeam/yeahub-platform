@@ -7,6 +7,7 @@ import { paymentHandlers } from '@/entities/payment';
 import { programmingLanguageHandlers } from '@/entities/programmingLanguage';
 import { questionHandlers, quizHandlers } from '@/entities/question';
 import { interviewHandlers } from '@/entities/quiz';
+import { referralHandlers } from '@/entities/referral';
 import { resourcesHandlers } from '@/entities/resource';
 import { skillHandlers } from '@/entities/skill';
 import { specializationHandlers } from '@/entities/specialization';
@@ -60,4 +61,5 @@ export const handlers = [
 	...deleteTaskHandlers,
 	...setActiveProfileHandlers,
 	...vacancyHandlers,
+	...referralHandlers,
 ];

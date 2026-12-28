@@ -31,4 +31,5 @@ export const i18Namespace = {
 	featureFlags: 'featureFlags',
 	vacancies: 'vacancies',
 	vacanciesMarket: 'vacanciesMarket',
+	referral: 'referral',
 };
