@@ -16,6 +16,7 @@ import { topicHandlers } from '@/entities/topic';
 import { userHandlers } from '@/entities/user';
 import { vacancyHandlers } from '@/entities/vacancy';
 
+import { collectionCreateHandlers } from '@/features/collections/createCollection';
 import { collectionDeleteHandlers } from '@/features/collections/deleteCollection';
 import { createCompanyHandlers } from '@/features/company/createCompany';
 import { setActiveProfileHandlers } from '@/features/profile/setActiveProfile';
@@ -43,6 +44,7 @@ export const handlers = [
 	...questionEditHandlers,
 	...collectionHandlers,
 	...collectionDeleteHandlers,
+	...collectionCreateHandlers,
 	...specializationHandlers,
 	...featureFlagHandlers,
 	...questionDeleteHandlers,
