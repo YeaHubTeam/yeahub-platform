@@ -4,7 +4,7 @@ import { i18Namespace, InterviewStatistics } from '@/shared/config';
 import { useAppSelector } from '@/shared/libs';
 import { Flex } from '@/shared/ui/Flex';
 
-import { getIsVerified, getProfileId } from '@/entities/profile';
+import { getHasPremiumAccess, getIsVerified, getProfileId } from '@/entities/profile';
 import { useGetProfileQuizStatsQuery } from '@/entities/quiz';
 
 import { CategoryProgressList } from '@/widgets/interview/CategoryProgressList';
@@ -21,18 +21,21 @@ const InterviewStatisticsPage = () => {
 	const profileId = useAppSelector(getProfileId);
 	const isVerified = useAppSelector(getIsVerified);
 
+	const hasPremiumAccess = useAppSelector(getHasPremiumAccess);
+
 	const {
 		data: profileStats,
 		isLoading,
 		refetch,
 		isError,
 	} = useGetProfileQuizStatsQuery(profileId, {
-		skip: !isVerified,
+		skip: !isVerified || !hasPremiumAccess,
 	});
 
 	return (
 		<PageWrapper
 			shouldVerify
+			shouldPremium
 			isLoading={isLoading}
 			skeleton={<InterviewStatisticsPageSkeleton />}
 			stubs={{ error: { onClick: refetch } }}
