@@ -56,6 +56,7 @@ interface TableV2BaseProps<
 	actions?: TableAction[];
 	entity?: TableActionsEntity;
 	onDelete?: (id: TableRowId) => void;
+	getRowClassName?: (row: T) => string;
 }
 
 type TableV2RowIdProps<T> = T extends { id: TableRowId }

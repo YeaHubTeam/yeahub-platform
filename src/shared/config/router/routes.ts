@@ -223,6 +223,10 @@ export const ROUTES = {
 	analytics: {
 		route: 'analytics',
 		page: '/analytics',
+		'user-rating': {
+			route: 'user-rating',
+			page: '/user-rating',
+		},
 	},
 	interview: {
 		route: 'interview',
