@@ -46,12 +46,14 @@ const CollectionsPage = () => {
 		onChangeSpecialization,
 		onChangeCompany,
 		onChangeIsMy,
+		onResetFilters,
 	} = useCollectionsFilters({
 		page: 1,
 	});
 
 	const onResetAll = () => {
 		dispatch(collectionsPageActions.resetFilters());
+		onResetFilters();
 	};
 
 	const {
