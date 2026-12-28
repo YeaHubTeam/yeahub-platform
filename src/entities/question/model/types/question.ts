@@ -139,3 +139,19 @@ export interface GetQuestionKeywordsParamsRequest {
 	limit?: number;
 	title?: string;
 }
+
+export interface GeneralProgressItem {
+	id: number;
+	skillCount: number;
+	questionCount: number;
+	averageProgress: number;
+	specialization: Specialization;
+}
+
+export interface GetGeneralProgressParamsRequest {
+	specializationId?: number;
+	page?: number;
+	limit?: number;
+}
+
+export type GetGeneralProgressResponse = Response<GeneralProgressItem[]>;

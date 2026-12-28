@@ -4,6 +4,7 @@ export type {
 	CreateOrEditQuestionFormValues,
 	GetQuestionsBySpecializationCountResponse,
 	GeneratedQuestionDto,
+	GeneralProgressItem,
 } from './model/types/question';
 export {
 	useGetQuestionByIdQuery,
@@ -12,6 +13,7 @@ export {
 	useGetPublicQuestionsListQuery,
 	useGetPublicQuestionByIdQuery,
 	useGetQuestionsSpecializationByIdCountQuery,
+	useGetGeneralProgressQuery,
 } from './api/questionApi';
 export { LS_INIT_QUESTION_ID } from './model/constants/question';
 export { getQuestionRoute } from '@/entities/question/lib/getQuestionRoute';
