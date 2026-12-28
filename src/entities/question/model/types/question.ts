@@ -139,3 +139,25 @@ export interface GetQuestionKeywordsParamsRequest {
 	limit?: number;
 	title?: string;
 }
+
+export interface TopStat {
+	questionId: number;
+	title: string;
+	answersCount: number;
+	stat: number;
+}
+
+export interface QuestionMostDifficultSpec {
+	id: number;
+	specialization: Specialization;
+	calculatedAt: string;
+	topStat: TopStat[];
+}
+
+export type GetQuestionsMostDifficultBySpecIdResponse = Response<QuestionMostDifficultSpec>;
+
+export interface GetQuestionsMostDifficultBySpecIdParamsRequest {
+	specId: number;
+	page?: number;
+	limit?: number;
+}

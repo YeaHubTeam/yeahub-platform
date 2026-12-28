@@ -14,6 +14,8 @@ import {
 	GetQuestionsBySpecializationCountResponse,
 	GetQuestionKeywordsResponse,
 	GetQuestionKeywordsParamsRequest,
+	GetQuestionsMostDifficultBySpecIdParamsRequest,
+	GetQuestionsMostDifficultBySpecIdResponse,
 } from '../model/types/question';
 
 const questionApi = baseApi.injectEndpoints({
@@ -82,6 +84,16 @@ const questionApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.QUESTIONS],
 		}),
+		getQuestionsMostDifficultBySpecId: build.query<
+			GetQuestionsMostDifficultBySpecIdResponse,
+			GetQuestionsMostDifficultBySpecIdParamsRequest
+		>({
+			query: ({ specId, page, limit = 6 }) => ({
+				url: route(questionApiUrls.getQuestionsMostDifficultBySpecId, specId),
+				params: { page, limit },
+			}),
+			providesTags: [ApiTags.QUESTION_STATISTICS],
+		}),
 	}),
 });
 
@@ -93,4 +105,5 @@ export const {
 	useGetPublicQuestionByIdQuery,
 	useGetQuestionsSpecializationByIdCountQuery,
 	useGetQuestionsFilterKeywordsQuery,
+	useGetQuestionsMostDifficultBySpecIdQuery,
 } = questionApi;
