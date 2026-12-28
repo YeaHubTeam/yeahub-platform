@@ -26,23 +26,23 @@ export const useTasksFilters = (initialParams: TasksFilterParams) => {
 
 	const onChangeTitle = (title: TasksFilterParams['title']) => {
 		const normalized = title?.trim();
-		onFilterChange({ title: normalized?.length ? normalized : undefined });
+		onFilterChange({ title: normalized?.length ? normalized : undefined, page: 1 });
 	};
 
 	const onChangeDifficulty = (difficulty: TasksFilterParams['difficulty']) => {
-		onFilterChange({ difficulty });
+		onFilterChange({ difficulty, page: 1 });
 	};
 
 	const onChangeCategory = (category: TasksFilterParams['category']) => {
-		onFilterChange({ category });
+		onFilterChange({ category, page: 1 });
 	};
 
 	const onChangeCompanyId = (companyId: TasksFilterParams['companyId']) => {
-		onFilterChange({ companyId });
+		onFilterChange({ companyId, page: 1 });
 	};
 
 	const onChangeLangIds = (langIds?: TasksFilterParams['langIds']) => {
-		onFilterChange({ langIds });
+		onFilterChange({ langIds, page: 1 });
 	};
 
 	return {
