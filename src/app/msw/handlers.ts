@@ -17,8 +17,11 @@ import { userHandlers } from '@/entities/user';
 import { vacancyHandlers } from '@/entities/vacancy';
 
 import { collectionDeleteHandlers } from '@/features/collections/deleteCollection';
+import { createCompanyHandlers } from '@/features/company/createCompany';
 import { setActiveProfileHandlers } from '@/features/profile/setActiveProfile';
+import { questionCreateHandlers } from '@/features/question/createQuestion';
 import { questionDeleteHandlers } from '@/features/question/deleteQuestion';
+import { questionEditHandlers } from '@/features/question/editQuestion';
 import { learnQuestionHandlers } from '@/features/quiz/learnQuestion';
 import { resetQuestionHandlers } from '@/features/quiz/resetQuestionStudyProgress';
 import { skillDeleteHandlers } from '@/features/skill/deleteSkill';
@@ -32,9 +35,12 @@ import { deleteTaskHandlers } from '@/features/task/deleteTask';
 export const handlers = [
 	...authHandlers,
 	...companyHandlers,
+	...createCompanyHandlers,
 	...paymentHandlers,
 	...interviewHandlers,
 	...questionHandlers,
+	...questionCreateHandlers,
+	...questionEditHandlers,
 	...collectionHandlers,
 	...collectionDeleteHandlers,
 	...specializationHandlers,

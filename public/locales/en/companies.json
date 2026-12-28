@@ -1,11 +1,24 @@
 {
 	"title": {
+		"full": "Company name",
 		"short": "Name",
+		"label": "Add company name",
+		"placeholder": "Enter company name",
 		"my": "My companies"
 	},
 	"icon": {
-		"short": "Image"
+		"title": "Company image",
+		"short": "Image",
+		"label": "Add company image"
 	},
+	"description": {
+		"full": "Company description",
+		"short": "Description",
+		"label": "Add company description",
+		"placeholder": "Enter company description"
+	},
+	"create.page.title": "Creating new company",
+	"edit.page.title": "Edit company",
 	"author": "Author",
 	"author.placeholder": "Select author",
 	"created-at": "Creation date",
@@ -23,7 +36,8 @@
 		"empty": {
 			"companies": {
 				"title": "It looks like there are no companies yet",
-				"subtitle": "Create the first one — and start adding materials to the knowledge base"
+				"subtitle": "Create the first one — and start adding materials to the knowledge base",
+				"submit": "Add company"
 			}
 		},
 		"filter": {

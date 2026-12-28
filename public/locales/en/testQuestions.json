@@ -2,6 +2,27 @@
 	"title": {
 		"short": "Question"
 	},
+	"description": {
+		"title": "Description"
+	},
+	"status": {
+		"title": "Status",
+		"public": "Public",
+		"draft": "Draft"
+	},
+	"keywords": {
+		"title": "Keywords"
+	},
+	"variants": {
+		"title": "Answer options",
+		"description": "Add 2 to 6 options and mark the correct answers",
+		"optionTitle": "Answer option {{number}}",
+		"optionDescription": "Add the answer text",
+		"placeholder": "Enter an answer option",
+		"correct": "Correct answer",
+		"add": "Add an answer option",
+		"remove": "Remove answer option {{number}}"
+	},
 	"specialization": {
 		"title": "Specialization"
 	},
