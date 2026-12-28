@@ -37,6 +37,7 @@ export enum ApiTags {
 	TASK_CATEGORIES = 'task_categories',
 	PROGRAMMING_LANGUAGE = 'programming_language',
 	FEATURE_FLAGS = 'feature_flags',
+	FEATURE_FLAG_DETAIL = 'feature_flag_detail',
 	RESUME_ATS = 'resume_ats',
 	VACANCIES = 'vacancies',
 	VACANCIES_MARKET = 'vacancies_market',

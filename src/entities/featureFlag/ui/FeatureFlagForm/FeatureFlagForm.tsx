@@ -18,6 +18,11 @@ import { CreateOrEditFeatureFlagFormValues } from '../../model/types/featureFlag
 
 import styles from './FeatureFlagForm.module.css';
 
+interface FeatureFlagFormProps {
+	isEdit?: boolean;
+}
+
+export const FeatureFlagForm = ({ isEdit }: FeatureFlagFormProps) => {
 export const FeatureFlagForm = () => {
 	const { t } = useTranslation(i18Namespace.featureFlags);
 	const { control } = useFormContext<CreateOrEditFeatureFlagFormValues>();
@@ -26,8 +31,8 @@ export const FeatureFlagForm = () => {
 	return (
 		<Flex direction="column" className={styles.wrapper}>
 			<Text variant="body6" className={styles['title-form']}>
-				{t(FeatureFlagsTranslation.FORM_TITLE)}
-			</Text>
+	      {t(isEdit ? FeatureFlagsTranslation.FORM_EDIT_TITLE : FeatureFlagsTranslation.FORM_TITLE)}
+      </Text>
 			<Flex direction="column" gap="40">
 				<FormField
 					label={t(FeatureFlagsTranslation.FORM_FLAG_LABEL)}
