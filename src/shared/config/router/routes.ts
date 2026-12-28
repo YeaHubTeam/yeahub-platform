@@ -157,6 +157,10 @@ export const ROUTES = {
 	analytics: {
 		route: 'analytics',
 		page: '/analytics',
+		skills: {
+			route: 'skills',
+			page: '/analytics/skills',
+		},
 	},
 	interview: {
 		route: 'interview',

@@ -3,17 +3,20 @@ import { route } from '@/shared/libs';
 
 import { questionApiUrls } from '../model/constants/question';
 import {
-	GetQuestionsForLearnParamsRequest,
-	GetQuestionsForLearnResponse,
+	GetLearnedQuestionsBySkillStatRequest,
+	GetLearnedQuestionsBySkillStatResponse,
+	GetPublicQuestionByIdParamsRequest,
+	GetPublicQuestionByIdResponse,
 	GetQuestionByIdParamsRequest,
 	GetQuestionByIdResponse,
+	GetQuestionKeywordsParamsRequest,
+	GetQuestionKeywordsResponse,
+	GetQuestionsBySpecializationCountResponse,
+	GetQuestionsForLearnParamsRequest,
+	GetQuestionsForLearnResponse,
 	GetQuestionsListParamsRequest,
 	GetQuestionsListResponse,
-	GetPublicQuestionByIdResponse,
-	GetPublicQuestionByIdParamsRequest,
-	GetQuestionsBySpecializationCountResponse,
-	GetQuestionKeywordsResponse,
-	GetQuestionKeywordsParamsRequest,
+	ProgressByCategoriesData,
 } from '../model/types/question';
 
 const questionApi = baseApi.injectEndpoints({
@@ -82,6 +85,28 @@ const questionApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.QUESTIONS],
 		}),
+		getLearnedQuestionsBySkillStat: build.query<
+			ProgressByCategoriesData[],
+			GetLearnedQuestionsBySkillStatRequest
+		>({
+			query: (params) => ({
+				url: questionApiUrls.getLearnedQuestionsBySkillStatistics,
+				params: {
+					page: 1,
+					limit: 6,
+					...params,
+				},
+			}),
+			providesTags: [ApiTags.QUESTION_STATISTICS],
+			transformResponse: (
+				response: GetLearnedQuestionsBySkillStatResponse,
+			): ProgressByCategoriesData[] => {
+				return response.data.map(({ skill: { title }, learnedPercentage }) => ({
+					category: title,
+					value: learnedPercentage,
+				}));
+			},
+		}),
 	}),
 });
 
@@ -93,4 +118,5 @@ export const {
 	useGetPublicQuestionByIdQuery,
 	useGetQuestionsSpecializationByIdCountQuery,
 	useGetQuestionsFilterKeywordsQuery,
+	useGetLearnedQuestionsBySkillStatQuery,
 } = questionApi;

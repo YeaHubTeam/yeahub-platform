@@ -1365,3 +1365,7 @@ export enum VacanciesMarket {
 	STUB_EMPTY_TITLE = 'stub.empty.title',
 	STUB_EMPTY_SUBTITLE = 'stub.empty.subtitle',
 }
+
+export enum Analytics {
+	SKILL_STAT_TITLE = 'skill.stat.title',
+}

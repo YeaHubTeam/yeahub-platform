@@ -1,0 +1,15 @@
+.column-chart-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	width: 24px;
+	height: 209px;
+	overflow: hidden;
+}
+
+.column-chart {
+	width: 100%;
+	border-radius: 6px 6px 0 0;
+	background: linear-gradient(var(--color-purple-700), transparent);
+	transition: height 0.5s ease-in-out;
+}
