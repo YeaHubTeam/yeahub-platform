@@ -139,3 +139,21 @@ export interface GetQuestionKeywordsParamsRequest {
 	limit?: number;
 	title?: string;
 }
+
+export interface LearnedQuestionsBySkillStat {
+	id: number;
+	skill: { id: number; title: string };
+	total: number;
+	learnedPercentage: number;
+	calculatedAt: string;
+	rowNumber: number;
+}
+
+export interface GetLearnedQuestionsBySkillStatsParamsRequest {
+	page?: number;
+	limit?: number;
+	specializationId?: number;
+	skillId?: number;
+}
+
+export type GetLearnedQuestionsBySkillStatsResponse = Response<LearnedQuestionsBySkillStat[]>;
