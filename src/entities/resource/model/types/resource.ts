@@ -129,3 +129,9 @@ export type ResourceCreateError =
 	| 'externalproducts.resource_type.not_found'
 	| 'tinify.tinify.compress_failed'
 	| 'tinify.tinify.resize_failed';
+
+export type ResourceUpdateError =
+	| 'auth.auth.unauthorized'
+	| 'auth.user.verified'
+	| 'auth.roles.author_can_change_only_own'
+	| 'externalproducts.catalog.not_found';

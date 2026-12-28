@@ -52,10 +52,7 @@ export const ResourcesAdminTable = ({ resources }: ResourcesAdminTableProps) => 
 		{
 			id: 'type',
 			header: t(Resources.TYPE),
-			cell: ({ row }) =>
-				t(`resourceTypes.${row.type.code}`, {
-					ns: i18Namespace.marketplace,
-				}),
+			cell: ({ row }) => String(row.type.code),
 		},
 		{
 			id: 'url',
@@ -90,10 +87,11 @@ export const ResourcesAdminTable = ({ resources }: ResourcesAdminTableProps) => 
 			columns={columns}
 			selectedRowIds={selectedRowIds}
 			onSelectedRowIdsChange={setSelectedRowIds}
-			actions={['delete', 'copy']}
+			actions={['delete', 'copy', 'edit']}
 			isRowSelectionDisabled={(row) =>
 				!(isAdmin || (currentUserId !== '' && currentUserId === row.createdBy.id))
 			}
+			entity="resources"
 			onDelete={(id) => deleteResource(String(id))}
 		/>
 	);

@@ -131,6 +131,10 @@ export const ROUTES = {
 				route: ':resourceId',
 				page: '/admin/resources/:resourceId',
 			},
+			edit: {
+				route: ':resourceId/edit',
+				page: '/admin/resources/:resourceId/edit',
+			},
 		},
 		topics: {
 			route: 'topics',

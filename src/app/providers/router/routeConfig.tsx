@@ -107,6 +107,7 @@ import { InterviewRoute } from './InterviewRoute';
 import { UnAuthRoute } from './UnAuthRoute';
 
 import '../../styles/App.css';
+import { ResourceEditPage } from '@/pages/admin/resource/resourceEdit';
 
 export const allRoles: RoleName[] = [
 	'guest',
@@ -387,6 +388,7 @@ export const router = createBrowserRouter([
 						path: ROUTES.admin.resources.create.route,
 						element: <ResourceCreatePage />,
 					},
+					{ path: ROUTES.admin.resources.edit.route, element: <ResourceEditPage /> },
 				],
 			},
 			{

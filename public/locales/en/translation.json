@@ -227,6 +227,18 @@
 	},
 	"toast": {
 		"resources": {
+			"edit": {
+				"success": "Resource updated successfully",
+				"failed": "Failed to update resource",
+				"auth": {
+					"unauthorized": "Authentication required",
+					"userVerified": "Please verify your account",
+					"authorCanChangeOnlyOwn": "You can only edit your own resources"
+				},
+				"catalog": {
+					"notFound": "Resource not found"
+				}
+			},
 			"create": {
 				"success": "Resource successfully created",
 				"failed": "Failed to create resource",
