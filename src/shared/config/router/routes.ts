@@ -85,6 +85,10 @@ export const ROUTES = {
 		companies: {
 			route: 'companies',
 			page: '/admin/companies',
+			create: {
+				route: 'create',
+				page: '/admin/companies/create',
+			},
 		},
 		tasks: {
 			route: 'tasks',
@@ -150,6 +154,14 @@ export const ROUTES = {
 			create: {
 				route: 'create',
 				page: '/admin/test-questions/create',
+			},
+			details: {
+				route: ':testQuestionId',
+				page: '/admin/test-questions/:testQuestionId',
+			},
+			edit: {
+				route: ':testQuestionId/edit',
+				page: '/admin/test-questions/:testQuestionId/edit',
 			},
 		},
 	},

@@ -5,6 +5,8 @@ export { CompanyCompactListSkeleton } from './ui/CompanyCompactList/CompanyCompa
 export { PublicCompanySelect } from './ui/PublicCompanySelect/PublicCompanySelect';
 export { useGetCompaniesListQuery, useGetPublicCompaniesListQuery } from './api/companyApi';
 export type { Company } from './model/types/companyTypes';
+export { CompanyForm } from './ui/CompanyForm/CompanyForm';
+export { CompanyFormSkeleton } from './ui/CompanyForm/CompanyForm.skeleton';
 
 export { companyHandlers } from './api/__mocks__';
 export { companiesMock } from './api/__mocks__/data';

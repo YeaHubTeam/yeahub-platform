@@ -4,6 +4,7 @@ import { ROUTES } from '@/shared/config';
 import { Loader } from '@/shared/ui/Loader';
 
 import { CollectionCreateFormSkeleton } from '@/features/collections/createCollection';
+import { CompanyCreateFormSkeleton } from '@/features/company/createCompany';
 import { EditProfileFormSkeleton } from '@/features/profile/editProfileForm';
 import { QuestionCreateFormSkeleton } from '@/features/question/createQuestion';
 import { SpecializationCreateFormSkeleton } from '@/features/specialization/createSpecialization';
@@ -94,6 +95,8 @@ const SkeletonGenerator = () => {
 			return <QuestionCreateFormSkeleton />;
 		case ROUTES.admin.collections.create.page:
 			return <CollectionCreateFormSkeleton />;
+		case ROUTES.admin.companies.create.page:
+			return <CompanyCreateFormSkeleton />;
 		case ROUTES.admin.specializations.create.page:
 			return <SpecializationCreateFormSkeleton />;
 		case ROUTES.admin.questions.page:
