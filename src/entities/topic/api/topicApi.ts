@@ -1,7 +1,13 @@
 import { ApiTags, baseApi } from '@/shared/config';
+import { route } from '@/shared/libs';
 
 import { topicApiUrl } from '../model/constants/topicConstants';
-import { GetTopicsListParamsRequest, GetTopicsListResponse } from '../model/types/topic';
+import {
+	GetTopicByIdParamsRequest,
+	GetTopicByIdResponse,
+	GetTopicsListParamsRequest,
+	GetTopicsListResponse,
+} from '../model/types/topic';
 
 export const topicApi = baseApi.injectEndpoints({
 	endpoints: (build) => ({
@@ -12,7 +18,13 @@ export const topicApi = baseApi.injectEndpoints({
 			}),
 			providesTags: [ApiTags.TOPICS],
 		}),
+		getTopicById: build.query<GetTopicByIdResponse, GetTopicByIdParamsRequest>({
+			query: ({ topicId }) => ({
+				url: route(topicApiUrl.getTopicById, topicId),
+			}),
+			providesTags: [ApiTags.TOPICS],
+		}),
 	}),
 });
 
-export const { useGetTopicsListQuery } = topicApi;
+export const { useGetTopicsListQuery, useGetTopicByIdQuery } = topicApi;

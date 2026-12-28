@@ -63,6 +63,7 @@ import { TestQuestionDetailPage } from '@/pages/admin/testQuestion/testQuestionD
 import { TestQuestionEditPage } from '@/pages/admin/testQuestion/testQuestionEdit';
 import { TestQuestionsPage } from '@/pages/admin/testQuestion/testQuestions';
 import { TopicCreatePage } from '@/pages/admin/topic/topicCreate';
+import { TopicEditPage } from '@/pages/admin/topic/topicEdit';
 import { TopicsPage } from '@/pages/admin/topic/topics';
 import { UserDetailPage } from '@/pages/admin/user/userDetail';
 import { UserEditPage } from '@/pages/admin/user/userEdit';
@@ -372,6 +373,10 @@ export const router = createBrowserRouter([
 					{
 						path: ROUTES.admin.topics.create.route,
 						element: <TopicCreatePage />,
+					},
+					{
+						path: ROUTES.admin.topics.edit.route,
+						element: <TopicEditPage />,
 					},
 				],
 			},

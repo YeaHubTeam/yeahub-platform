@@ -5,6 +5,7 @@
 		"selected": "Selected topic"
 	},
 	"create.page.title": "Topic",
+	"edit.page.title": "Edit Topic",
 	"title": {
 		"short": "Title",
 		"full": "Topic title",
@@ -34,6 +35,11 @@
 				"title": "Unfortunately, no topics were found for your request",
 				"subtitle": "Try changing your search parameters or reset all filters"
 			}
+		},
+		"edit.access": {
+			"title": "No access to edit the topic",
+			"subtitle": "You are not the creator of this topic, so editing is not available",
+			"submit": "Return to the topics table"
 		}
 	}
 }

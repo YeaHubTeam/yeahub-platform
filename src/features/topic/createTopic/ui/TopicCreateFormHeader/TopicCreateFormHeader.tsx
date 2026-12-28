@@ -1,7 +1,7 @@
 import { useFormContext } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
-import { Translation } from '@/shared/config';
+import { i18Namespace, Translation } from '@/shared/config';
 import { BackButton } from '@/shared/ui/BackButton';
 import { Button } from '@/shared/ui/Button';
 import { Flex } from '@/shared/ui/Flex';
@@ -13,7 +13,7 @@ import { CreateTopicFormValues } from '../../model/types/topicCreateTypes';
 export const TopicCreateFormHeader = () => {
 	const [createTopicMutation, { isLoading }] = useCreateTopicMutation();
 	const { handleSubmit } = useFormContext<CreateTopicFormValues>();
-	const { t } = useTranslation(['topic', 'translation']);
+	const { t } = useTranslation(i18Namespace.translation);
 
 	const onCreateTopic = async (data: CreateTopicFormValues) => {
 		await createTopicMutation(data);
@@ -25,7 +25,7 @@ export const TopicCreateFormHeader = () => {
 			<Flex gap="12">
 				<FormCancelButton disabled={isLoading} />
 				<Button size="large" disabled={isLoading} onClick={handleSubmit(onCreateTopic)}>
-					{t(Translation.SAVE, { ns: 'translation' })}
+					{t(Translation.SAVE)}
 				</Button>
 			</Flex>
 		</Flex>
