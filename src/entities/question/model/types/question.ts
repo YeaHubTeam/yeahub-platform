@@ -147,12 +147,14 @@ export interface TopStat {
 	stat: number;
 }
 
-export type GetQuestionsMostDifficultBySpecIdResponse = Response<{
+export interface QuestionMostDifficultSpec {
 	id: number;
 	specialization: Specialization;
 	calculatedAt: string;
 	topStat: TopStat[];
-}>;
+}
+
+export type GetQuestionsMostDifficultBySpecIdResponse = Response<QuestionMostDifficultSpec>;
 
 export interface GetQuestionsMostDifficultBySpecIdParamsRequest {
 	specId: number;

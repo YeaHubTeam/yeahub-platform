@@ -1,1 +1,7 @@
-{}
+{
+	"most.difficult.questions": {
+		"title": {
+			"widget": "Топ самых сложных вопросов {{text}}"
+		}
+	}
+}

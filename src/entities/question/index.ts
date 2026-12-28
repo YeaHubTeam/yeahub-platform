@@ -4,6 +4,7 @@ export type {
 	CreateOrEditQuestionFormValues,
 	GetQuestionsBySpecializationCountResponse,
 	GeneratedQuestionDto,
+	TopStat,
 } from './model/types/question';
 export {
 	useGetQuestionByIdQuery,
