@@ -66,7 +66,7 @@ export const BaseFilterSection = <T,>({
 				}}
 			>
 				{data &&
-					data.map((item) => {
+					data.filter(Boolean).map((item) => {
 						const click = onClick ? onHandleClick(item.id) : undefined;
 						const isDisabled = Boolean(disabled || item.disabled);
 						const isActive = Boolean((!isDisabled && item.active) || isAllActive);
