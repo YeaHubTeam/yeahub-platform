@@ -20,6 +20,7 @@ import { collectionDeleteHandlers } from '@/features/collections/deleteCollectio
 import { createCompanyHandlers } from '@/features/company/createCompany';
 import { setActiveProfileHandlers } from '@/features/profile/setActiveProfile';
 import { questionDeleteHandlers } from '@/features/question/deleteQuestion';
+import { questionEditHandlers } from '@/features/question/editQuestion';
 import { learnQuestionHandlers } from '@/features/quiz/learnQuestion';
 import { resetQuestionHandlers } from '@/features/quiz/resetQuestionStudyProgress';
 import { skillDeleteHandlers } from '@/features/skill/deleteSkill';
@@ -37,6 +38,7 @@ export const handlers = [
 	...paymentHandlers,
 	...interviewHandlers,
 	...questionHandlers,
+	...questionEditHandlers,
 	...collectionHandlers,
 	...collectionDeleteHandlers,
 	...specializationHandlers,
