@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
 
-import { Companies, i18Namespace } from '@/shared/config';
+import { Companies, i18Namespace, ROUTES } from '@/shared/config';
 import { SelectedAdminEntities, useAppSelector } from '@/shared/libs';
 import { Card } from '@/shared/ui/Card';
 import { Flex } from '@/shared/ui/Flex';
@@ -22,6 +23,7 @@ import { CompaniesPageSkeleton } from './CompaniesPage.skeleton';
 const CompaniesPage = () => {
 	const [selectedCompanies, setSelectedCompanies] = useState<SelectedAdminEntities<string>>([]);
 	const { t } = useTranslation(i18Namespace.companies);
+	const navigate = useNavigate();
 	const userId = useAppSelector(getUserId);
 
 	const {
@@ -51,6 +53,8 @@ const CompaniesPage = () => {
 		empty: {
 			title: t(Companies.STUB_EMPTY_COMPANIES_TITLE),
 			subtitle: t(Companies.STUB_EMPTY_COMPANIES_SUBTITLE),
+			buttonText: t(Companies.STUB_EMPTY_COMPANIES_SUBMIT),
+			onClick: () => navigate(ROUTES.admin.companies.create.page),
 		},
 		'filter-empty': {
 			title: t(Companies.STUB_FILTER_COMPANIES_TITLE),
@@ -87,6 +91,7 @@ const CompaniesPage = () => {
 			{({ content, pagination }) => (
 				<Flex componentType="main" direction="column" gap="24">
 					<SearchSection
+						to={ROUTES.admin.companies.create.page}
 						searchValue={filters.title}
 						onSearch={onChangeTitle}
 						hasFilters={hasDrawerFilters}

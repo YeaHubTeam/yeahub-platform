@@ -85,6 +85,10 @@ export const ROUTES = {
 		companies: {
 			route: 'companies',
 			page: '/admin/companies',
+			create: {
+				route: 'create',
+				page: '/admin/companies/create',
+			},
 		},
 		tasks: {
 			route: 'tasks',
