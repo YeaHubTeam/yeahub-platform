@@ -72,7 +72,8 @@
 			"companies": "Companies",
 			"vacancies": "Vacancies",
 			"analytics": "Analytics",
-			"topics": "Topics"
+			"topics": "Topics",
+			"feature-flags": "Flags feature"
 		}
 	},
 	"keyword": {
@@ -273,6 +274,12 @@
 					"success": "Tasks successfully deleted",
 					"failed": "Tasks could not be deleted"
 				}
+			}
+		},
+		"feature-flags": {
+			"create": {
+				"success": "Feature flag created successfully",
+				"failed": "Feature flag could not be created"
 			}
 		},
 		"questions": {

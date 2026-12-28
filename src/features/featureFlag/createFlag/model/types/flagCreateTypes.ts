@@ -1,0 +1,6 @@
+import { CreateOrEditFeatureFlagFormValues, FeatureFlag } from '@/entities/featureFlag';
+
+export type CreateFeatureFlagFormValues = Omit<CreateOrEditFeatureFlagFormValues, 'id'>;
+
+export type CreateFeatureFlagBodyRequest = CreateFeatureFlagFormValues;
+export type CreateFeatureFlagResponse = FeatureFlag;

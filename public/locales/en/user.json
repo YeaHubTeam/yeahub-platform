@@ -10,7 +10,8 @@
 		"HR": "HR",
 		"admin": "Admin",
 		"author": "Author",
-		"member": "Member"
+		"member": "Member",
+		"mentor": "Mentor"
 	},
 	"user.name": "User",
 	"username": "Nickname",

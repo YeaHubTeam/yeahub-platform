@@ -1,0 +1,62 @@
+{
+	"stub": {
+		"empty.flags": {
+			"public": {
+				"title": "No feature flags found yet",
+				"subtitle": "Feature flags are added periodically, just wait a bit",
+				"filters": {
+					"subtitle": "Try changing the query or conditions to search for a feature flag."
+				}
+			},
+			"admin": {
+				"title": "No feature flags found yet",
+				"subtitle": "Wait for one of the users to create their own feature flag, or create it yourself",
+				"submit": "Add"
+			}
+		}
+	},
+	"table": {
+		"flag": "Flag",
+		"description": "Description",
+		"roles": "Roles",
+		"client": "Client",
+		"activity": "Activity",
+		"created": "Creation date"
+	},
+	"search": {
+		"placeholder": "Enter a flag..."
+	},
+	"filter": {
+		"enabled": {
+			"true": "On",
+			"false": "Off"
+		}
+	},
+	"edit.page.title": "Editing feature flag",
+	"create.page.title": "Creating feature flag",
+	"flag": {
+		"subtitle": "Add a flag",
+		"title": "Flag"
+	},
+	"description": {
+		"subtitle": "Add a description",
+		"title": "Description"
+	},
+	"roles": {
+		"subtitle": "Choose role tags",
+		"title": "Choose a user role",
+		"choose": "Select a role from the list",
+		"selected": "Selected role tags"
+	},
+	"select.empty": "There are no options",
+	"client": {
+		"subtitle": "Choose an app type the flag was created for",
+		"title": "Client type",
+		"choose": "Select an app type from the list",
+		"selected": "Selected app type"
+	},
+	"activity": {
+		"subtitle": "Choose whether the feature flag is enabled or not",
+		"title": "Activity"
+	}
+}

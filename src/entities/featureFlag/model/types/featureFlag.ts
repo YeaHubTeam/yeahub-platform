@@ -40,7 +40,7 @@ export interface GetFeatureFlagsListParamsRequest {
 	limit?: number;
 	search?: string;
 	enabled?: boolean;
-	roleIds?: string;
+	roleIds?: number[];
 	clientType?: ClientType;
 }
 
@@ -48,5 +48,5 @@ export type CreateOrEditFeatureFlagFormValues = Omit<
 	FeatureFlagApiItem,
 	'roles' | 'createdAt' | 'updatedAt'
 > & {
-	roleIds: number[];
+	roleIds?: number[];
 };

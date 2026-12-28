@@ -98,6 +98,22 @@ export const ROUTES = {
 				page: '/admin/tasks/:taskId',
 			},
 		},
+		'feature-flags': {
+			route: 'feature-flags',
+			page: '/admin/feature-flags',
+			details: {
+				route: ':flagId',
+				page: '/admin/feature-flags/:flagId',
+			},
+			edit: {
+				route: ':flagId/edit',
+				page: '/admin/feature-flags/:flagId/edit',
+			},
+			create: {
+				route: 'create',
+				page: '/admin/feature-flags/create',
+			},
+		},
 	},
 	auth: {
 		route: 'auth',
