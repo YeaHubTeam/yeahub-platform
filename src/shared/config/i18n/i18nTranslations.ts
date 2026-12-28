@@ -58,6 +58,7 @@ export enum Translation {
 	SIDEBAR_MENU_COLLECTIONS = 'sidebar.menu.collections',
 	SIDEBAR_MENU_ANALYTICS = 'sidebar.menu.analytics',
 	SIDEBAR_MENU_TASKS = 'sidebar.menu.tasks',
+	SIDEBAR_MENU_FEATURE_FLAGS = 'sidebar.menu.feature-flags',
 	KEYWORD_LABEL = 'keyword.label',
 	KEYWORD_PLACEHOLDER = 'keyword.placeholder',
 	KEYWORD_NOT_FOUND = 'keyword.not.found',
@@ -841,6 +842,7 @@ export enum User {
 	AUTHOR = 'roles.author',
 	ADMIN = 'roles.admin',
 	MEMBER = 'roles.member',
+	MENTOR = 'roles.mentor',
 	USER_NAME = 'user.name',
 	USERNAME = 'username',
 	AVATAR = 'avatar',
@@ -1325,6 +1327,21 @@ export enum Tasks {
 	OUTPUT_RESULT_MEMORY_USAGE = 'output.result.memory.usage',
 
 	WARNING_INTRO = 'warning.intro',
+}
+
+export enum FeatureFlags {
+	TABLE_FLAG = 'table.flag',
+	TABLE_DESCRIPTION = 'table.description',
+	TABLE_ROLES = 'table.roles',
+	TABLE_CLIENT = 'table.client',
+	TABLE_ACTIVITY = 'table.activity',
+	TABLE_CREATED = 'table.created',
+	SEARCH_PLACEHOLDER = 'search.placeholder',
+	STUB_EMPTY_FLAGS_ADMIN_TITLE = 'stub.empty.flags.admin.title',
+	STUB_EMPTY_FLAGS_ADMIN_SUBTITLE = 'stub.empty.flags.admin.subtitle',
+	STUB_EMPTY_FLAGS_ADMIN_SUBMIT = 'stub.empty.flags.admin.submit',
+	FILTER_ENABLED_TRUE = 'filter.enabled.true',
+	FILTER_ENABLED_FALSE = 'filter.enabled.false',
 }
 
 export enum Vacancies {

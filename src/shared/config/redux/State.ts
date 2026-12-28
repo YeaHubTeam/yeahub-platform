@@ -6,6 +6,7 @@ import { ActiveQuizState } from '@/entities/quiz';
 import { ActiveSubscriptionState } from '@/entities/subscription';
 
 import { CollectionsPageState } from '@/pages/admin/collection/collections';
+import { FeatureFlagsTablePageState } from '@/pages/admin/feature-flags';
 import { QuestionsTablePageState } from '@/pages/admin/question/questions';
 import { SkillsPageState } from '@/pages/admin/skill/skills';
 import { SpecializationsPageState } from '@/pages/admin/specialization/specializations';
@@ -23,5 +24,6 @@ export interface State {
 	profile: ProfileState;
 	collectionsPage: CollectionsPageState;
 	tasksTablePage: TasksTablePageState;
+	featureFlagsTablePage: FeatureFlagsTablePageState;
 	featureFlag: FeatureFlagState;
 }

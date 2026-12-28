@@ -1,0 +1,35 @@
+{
+	"stub": {
+		"empty.flags": {
+			"public": {
+				"title": "No feature flags found yet",
+				"subtitle": "Feature flags are added periodically, just wait a bit",
+				"filters": {
+					"subtitle": "Try changing the query or conditions to search for a feature flag."
+				}
+			},
+			"admin": {
+				"title": "No feature flags found yet",
+				"subtitle": "Wait for one of the users to create their own feature flag, or create it yourself",
+				"submit": "Add"
+			}
+		}
+	},
+	"table": {
+		"flag": "Flag",
+		"description": "Description",
+		"roles": "Roles",
+		"client": "Client",
+		"activity": "Activity",
+		"created": "Creation date"
+	},
+	"search": {
+		"placeholder": "Enter a flag..."
+	},
+	"filter": {
+		"enabled": {
+			"true": "On",
+			"false": "Off"
+		}
+	}
+}
